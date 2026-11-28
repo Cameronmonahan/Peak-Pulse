@@ -464,7 +464,7 @@
     },
     {
       "date": "2026-11-28",
-      "posted": false,
+      "posted": true,
       "followers": 5095,
       "stories": 0
     }
@@ -2866,7 +2866,7 @@
       "date": "2026-11-28",
       "posted": true,
       "followers": 4517,
-      "stories": 2
+      "stories": 3
     }
   ],
   "peakexposuremedia": [
@@ -5699,7 +5699,7 @@
     {
       "date": "2026-11-28",
       "posted": true,
-      "followers": 9809,
+      "followers": 9814,
       "stories": 3
     }
   ],
