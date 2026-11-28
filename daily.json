@@ -465,7 +465,7 @@
     {
       "date": "2026-11-28",
       "posted": false,
-      "followers": 5094,
+      "followers": 5095,
       "stories": 0
     }
   ],
@@ -1434,7 +1434,7 @@
     },
     {
       "date": "2026-11-28",
-      "posted": false,
+      "posted": true,
       "followers": 10629,
       "stories": 0
     }
@@ -2397,7 +2397,7 @@
     },
     {
       "date": "2026-11-28",
-      "posted": false,
+      "posted": true,
       "followers": 927,
       "stories": 0
     }
@@ -2864,9 +2864,9 @@
     },
     {
       "date": "2026-11-28",
-      "posted": false,
-      "followers": 4518,
-      "stories": 0
+      "posted": true,
+      "followers": 4517,
+      "stories": 2
     }
   ],
   "peakexposuremedia": [
@@ -4855,7 +4855,7 @@
     },
     {
       "date": "2026-11-28",
-      "posted": false,
+      "posted": true,
       "followers": 482
     }
   ],
@@ -5699,7 +5699,7 @@
     {
       "date": "2026-11-28",
       "posted": true,
-      "followers": 9797,
+      "followers": 9809,
       "stories": 3
     }
   ],
