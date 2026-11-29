@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:39:27.000Z",
+  "generatedAt": "2026-11-29T00:20:53.000Z",
   "weekStart": "2026-11-23T07:00:00.000Z",
   "weekEnd": "2026-11-29T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4517,
-      "deltaToday": -3,
+      "followers": 4516,
+      "deltaToday": -4,
       "engagementRate": 0.67,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
@@ -58,8 +58,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5095,
-      "deltaToday": 0,
+      "followers": 5094,
+      "deltaToday": -1,
       "engagementRate": 0.31,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
@@ -163,8 +163,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9814,
-      "deltaToday": 51,
+      "followers": 9834,
+      "deltaToday": 71,
       "engagementRate": 0.66,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
