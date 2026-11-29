@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:48:37.000Z",
+  "generatedAt": "2026-11-29T17:34:09.000Z",
   "weekStart": "2026-11-23T07:00:00.000Z",
   "weekEnd": "2026-11-29T07:00:00.000Z",
   "accounts": {
@@ -102,8 +102,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10628,
-      "deltaToday": -1,
+      "followers": 10629,
+      "deltaToday": 0,
       "engagementRate": 0.12,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
@@ -111,7 +111,8 @@
         "2026-11-25T12:00:00.000Z",
         "2026-11-26T12:00:00.000Z",
         "2026-11-27T12:00:00.000Z",
-        "2026-11-28T12:00:00.000Z"
+        "2026-11-28T12:00:00.000Z",
+        "2026-11-29T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -163,8 +164,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9875,
-      "deltaToday": 28,
+      "followers": 9885,
+      "deltaToday": 38,
       "engagementRate": 0.66,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
