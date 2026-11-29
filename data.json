@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:34:09.000Z",
+  "generatedAt": "2026-11-29T19:30:55.000Z",
   "weekStart": "2026-11-23T07:00:00.000Z",
   "weekEnd": "2026-11-29T07:00:00.000Z",
   "accounts": {
@@ -58,8 +58,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5094,
-      "deltaToday": 1,
+      "followers": 5093,
+      "deltaToday": 0,
       "engagementRate": 0.31,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
@@ -95,7 +95,8 @@
         "2026-11-25T12:00:00.000Z",
         "2026-11-26T12:00:00.000Z",
         "2026-11-27T12:00:00.000Z",
-        "2026-11-28T12:00:00.000Z"
+        "2026-11-28T12:00:00.000Z",
+        "2026-11-29T12:00:00.000Z"
       ]
     },
     "marwooddesign": {
@@ -164,8 +165,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9885,
-      "deltaToday": 38,
+      "followers": 9894,
+      "deltaToday": 47,
       "engagementRate": 0.66,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
