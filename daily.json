@@ -1470,8 +1470,8 @@
     },
     {
       "date": "2026-11-30",
-      "posted": false,
-      "followers": 10630,
+      "posted": true,
+      "followers": 10629,
       "stories": 0
     }
   ],
@@ -4730,7 +4730,7 @@
     {
       "date": "2026-11-30",
       "posted": false,
-      "followers": 802
+      "followers": 801
     }
   ],
   "legacyflooringsd_fb": [
@@ -5859,8 +5859,8 @@
     {
       "date": "2026-11-30",
       "posted": true,
-      "followers": 9957,
-      "stories": 1
+      "followers": 9962,
+      "stories": 3
     }
   ],
   "ventisalesgroup_finsta": [
