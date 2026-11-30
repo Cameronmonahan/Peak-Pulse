@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:36:52.000Z",
+  "generatedAt": "2026-11-30T21:16:04.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -87,10 +87,12 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10630,
-      "deltaToday": 1,
+      "followers": 10629,
+      "deltaToday": 0,
       "engagementRate": 0.1,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "ventisalesgroup": {
       "name": "Venti Sales Group",
@@ -127,8 +129,8 @@
       "name": "The Nano Nature",
       "handle": "the.nano.nature",
       "platform": "tiktok",
-      "followers": 802,
-      "deltaToday": 0,
+      "followers": 801,
+      "deltaToday": -1,
       "engagementRate": 29.5,
       "postDates": []
     },
@@ -136,8 +138,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9957,
-      "deltaToday": 37,
+      "followers": 9962,
+      "deltaToday": 42,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z"
