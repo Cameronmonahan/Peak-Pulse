@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:08:23.000Z",
+  "generatedAt": "2026-11-30T04:11:47.000Z",
   "weekStart": "2026-11-23T07:00:00.000Z",
   "weekEnd": "2026-11-29T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4516,
-      "deltaToday": 0,
+      "followers": 4515,
+      "deltaToday": -1,
       "engagementRate": 0.67,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
@@ -20,8 +20,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17907,
-      "deltaToday": 4,
+      "followers": 17909,
+      "deltaToday": 6,
       "engagementRate": 1.9,
       "postDates": [
         "2026-11-23T12:00:00.000Z"
@@ -103,8 +103,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10630,
-      "deltaToday": 1,
+      "followers": 10629,
+      "deltaToday": 0,
       "engagementRate": 0.12,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
@@ -135,8 +135,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 928,
-      "deltaToday": 1,
+      "followers": 927,
+      "deltaToday": 0,
       "engagementRate": 3.16,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
@@ -166,8 +166,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9911,
-      "deltaToday": 64,
+      "followers": 9921,
+      "deltaToday": 74,
       "engagementRate": 0.66,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
