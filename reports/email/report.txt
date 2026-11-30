@@ -1,28 +1,30 @@
-Peak Pulse weekly report: Nov 16 – Nov 22
+Peak Pulse weekly report: Nov 23 – Nov 29
 
-Net followers +1,630 | Posted days 43 | Stories 55 | 5-5-5 days 0
+Net followers +772 | Posted days 38 | Stories 38 | 5-5-5 days 0
 
 FOR MONDAY'S MEETING
 - The Nano Nature had no Instagram posts logged this week.
-- Marwood Premium Cabinetry Batch 1 (Nov 19): 10 of 14 posts delivered.
+- Legacy Flooring Batch 2 (Nov 26): 4 of 14 posts delivered.
 
 Client | Platform | Followers | Change | Posted | Stories | 5-5-5 | Engagement
-Paragon Custom Homes | Instagram | 5,096 | +1 | 4/7 | 0 | 0/7 | 0.31%
-Paragon Custom Homes | TikTok | 48 | 0 | 0/7 | – | – | 41.25%
-Legacy Flooring | Instagram | 1,299 | -4 | 5/7 | 0 | 0/7 | 0.28%
-Legacy Flooring | Facebook | 482 | +1 | 7/7 | – | – | –
-Marwood Premium Cabinetry | Instagram | 10,635 | -13 | 7/7 | 1 | 0/7 | 0.12%
-Venti Sales Group | Instagram | 119 | +4 | 5/7 | 0 | 0/7 | 3.87%
-Guide N Gallop | Instagram | 924 | +10 | 4/7 | 8 | 0/7 | 3.16%
-Louie Hamner | Instagram | 4,508 | +733 | 4/7 | 17 | 0/7 | 0.67%
-Peak Exposure Media | Instagram | 17,913 | -48 | 1/7 | 0 | 0/7 | –
-The Nano Nature | Instagram | 1,983 | -8 | 0/7 | 0 | 0/7 | 22.63%
-The Nano Nature | TikTok | 801 | -1 | 0/7 | – | – | 29.51%
-Built by Kate | Instagram | 9,146 | +955 | 6/7 | 29 | 0/7 | –
+Paragon Custom Homes | Instagram | 5,093 | -3 | 3/7 | 0 | 0/7 | 0.28%
+Paragon Custom Homes | TikTok | 48 | 0 | 0/7 | – | – | 41.67%
+Legacy Flooring | Instagram | 1,302 | +3 | 5/7 | 0 | 0/7 | 0.25%
+Legacy Flooring | Facebook | 482 | 0 | 7/7 | – | – | –
+Marwood Premium Cabinetry | Instagram | 10,629 | -6 | 7/7 | 0 | 0/7 | 0.10%
+Venti Sales Group | Instagram | 119 | 0 | 5/7 | 0 | 0/7 | 3.53%
+Guide N Gallop | Instagram | 927 | +3 | 3/7 | 6 | 0/7 | 2.72%
+Louie Hamner | Instagram | 4,515 | +7 | 3/7 | 8 | 0/7 | 0.56%
+Peak Exposure Media | Instagram | 17,909 | -4 | 1/7 | 1 | 0/7 | 0.43%
+The Nano Nature | Instagram | 1,980 | -3 | 0/7 | 0 | 0/7 | 22.65%
+The Nano Nature | TikTok | 802 | +1 | 0/7 | – | – | 29.50%
+Built by Kate | Instagram | 9,920 | +774 | 4/7 | 23 | 0/7 | 1.76%
 
 CONTENT BATCHES DUE
-Paragon Custom Homes Batch 1 (Nov 19): 8/7 posts [completed Nov 19]
-Marwood Premium Cabinetry Batch 1 (Nov 19): 10/14 posts [not completed yet]
+Legacy Flooring Batch 2 (Nov 26): 4/14 posts [not completed yet]
+Venti Sales Group Batch 1 (Nov 24): 11/10 posts [completed Nov 24]
+Guide N Gallop Batch 2 (Nov 26): 12/7 posts [completed Nov 26]
+Louie Hamner Batch 2 (Nov 26): 8/7 posts [completed Nov 26]
 
-PDF report: https://cameronmonahan.github.io/Peak-Pulse/reports/peak-pulse-2026-11-16.pdf
+PDF report: https://cameronmonahan.github.io/Peak-Pulse/reports/peak-pulse-2026-11-23.pdf
 Live dashboard: https://cameronmonahan.github.io/Peak-Pulse/
