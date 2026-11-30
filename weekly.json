@@ -43,6 +43,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 0.31
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 0.28
     }
   ],
   "legacyflooringsd": [
@@ -85,6 +89,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 0.28
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 0.25
     }
   ],
   "marwooddesign": [
@@ -127,6 +135,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 0.12
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 0.1
     }
   ],
   "ventisalesgroup": [
@@ -173,6 +185,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 3.87
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 3.53
     }
   ],
   "guide_n_gallop": [
@@ -219,6 +235,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 3.16
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 2.72
     }
   ],
   "louiehamner": [
@@ -265,6 +285,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 0.67
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 0.56
     }
   ],
   "built.bykate": [
@@ -291,12 +315,20 @@
     {
       "weekStart": "2026-11-09",
       "engagementRate": 0.66
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 1.76
     }
   ],
   "peakexposuremedia": [
     {
       "weekStart": "2026-10-12",
       "engagementRate": 1.9
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 0.43
     }
   ],
   "thenanonature": [
@@ -323,6 +355,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 22.63
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 22.65
     }
   ],
   "diamondstrengthandwellness": [
@@ -349,6 +385,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 9.75
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 9.65
     }
   ],
   "paragon_custom_const": [
@@ -375,6 +415,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 41.25
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 41.67
     }
   ],
   "the.nano.nature": [
@@ -401,6 +445,10 @@
     {
       "weekStart": "2026-11-16",
       "engagementRate": 29.51
+    },
+    {
+      "weekStart": "2026-11-23",
+      "engagementRate": 29.5
     }
   ],
   "legacyflooringsd_fb": [
