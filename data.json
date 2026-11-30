@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:11:47.000Z",
+  "generatedAt": "2026-11-30T04:35:23.000Z",
   "weekStart": "2026-11-23T07:00:00.000Z",
   "weekEnd": "2026-11-29T07:00:00.000Z",
   "accounts": {
@@ -9,7 +9,7 @@
       "platform": "instagram",
       "followers": 4515,
       "deltaToday": -1,
-      "engagementRate": 0.67,
+      "engagementRate": 0.56,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
         "2026-11-26T12:00:00.000Z",
@@ -22,7 +22,7 @@
       "platform": "instagram",
       "followers": 17909,
       "deltaToday": 6,
-      "engagementRate": 1.9,
+      "engagementRate": 0.43,
       "postDates": [
         "2026-11-23T12:00:00.000Z"
       ]
@@ -33,7 +33,7 @@
       "platform": "instagram",
       "followers": 1980,
       "deltaToday": 2,
-      "engagementRate": 22.63,
+      "engagementRate": 22.65,
       "postDates": []
     },
     "diamondstrengthandwellness": {
@@ -42,7 +42,7 @@
       "platform": "instagram",
       "followers": 199,
       "deltaToday": 2,
-      "engagementRate": 9.75,
+      "engagementRate": 9.65,
       "postDates": []
     },
     "diamondstrengthandwellness_fb": {
@@ -60,7 +60,7 @@
       "platform": "instagram",
       "followers": 5093,
       "deltaToday": 0,
-      "engagementRate": 0.31,
+      "engagementRate": 0.28,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
         "2026-11-26T12:00:00.000Z",
@@ -73,7 +73,7 @@
       "platform": "instagram",
       "followers": 1302,
       "deltaToday": 0,
-      "engagementRate": 0.28,
+      "engagementRate": 0.25,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
         "2026-11-24T12:00:00.000Z",
@@ -105,7 +105,7 @@
       "platform": "instagram",
       "followers": 10629,
       "deltaToday": 0,
-      "engagementRate": 0.12,
+      "engagementRate": 0.1,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
         "2026-11-24T12:00:00.000Z",
@@ -122,7 +122,7 @@
       "platform": "instagram",
       "followers": 119,
       "deltaToday": 0,
-      "engagementRate": 3.87,
+      "engagementRate": 3.53,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
         "2026-11-24T12:00:00.000Z",
@@ -137,7 +137,7 @@
       "platform": "instagram",
       "followers": 927,
       "deltaToday": 0,
-      "engagementRate": 3.16,
+      "engagementRate": 2.72,
       "postDates": [
         "2026-11-24T12:00:00.000Z",
         "2026-11-26T12:00:00.000Z",
@@ -150,7 +150,7 @@
       "platform": "tiktok",
       "followers": 48,
       "deltaToday": 0,
-      "engagementRate": 41.25,
+      "engagementRate": 41.67,
       "postDates": []
     },
     "the.nano.nature": {
@@ -159,16 +159,16 @@
       "platform": "tiktok",
       "followers": 802,
       "deltaToday": 0,
-      "engagementRate": 29.51,
+      "engagementRate": 29.5,
       "postDates": []
     },
     "built.bykate": {
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9921,
-      "deltaToday": 74,
-      "engagementRate": 0.66,
+      "followers": 9920,
+      "deltaToday": 73,
+      "engagementRate": 1.76,
       "postDates": [
         "2026-11-23T12:00:00.000Z",
         "2026-11-25T12:00:00.000Z",
