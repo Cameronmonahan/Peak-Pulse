@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:04:27.000Z",
+  "generatedAt": "2026-11-30T19:36:52.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -10,7 +10,9 @@
       "followers": 4517,
       "deltaToday": 2,
       "engagementRate": 0.56,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
@@ -55,7 +57,9 @@
       "followers": 5093,
       "deltaToday": 0,
       "engagementRate": 0.28,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd": {
       "name": "Legacy Flooring",
@@ -64,7 +68,9 @@
       "followers": 1302,
       "deltaToday": 0,
       "engagementRate": 0.25,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd_fb": {
       "name": "Legacy Flooring",
@@ -73,7 +79,9 @@
       "followers": 482,
       "deltaToday": 0,
       "engagementRate": 0.37,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "marwooddesign": {
       "name": "Marwood Premium Cabinetry",
@@ -91,7 +99,9 @@
       "followers": 119,
       "deltaToday": 0,
       "engagementRate": 3.53,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
@@ -100,7 +110,9 @@
       "followers": 926,
       "deltaToday": -1,
       "engagementRate": 2.72,
-      "postDates": []
+      "postDates": [
+        "2026-11-30T12:00:00.000Z"
+      ]
     },
     "paragon_custom_const": {
       "name": "Paragon Custom Homes",
@@ -124,8 +136,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9947,
-      "deltaToday": 27,
+      "followers": 9957,
+      "deltaToday": 37,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z"
