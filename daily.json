@@ -1488,7 +1488,7 @@
     },
     {
       "date": "2026-12-01",
-      "posted": false,
+      "posted": true,
       "followers": 10631,
       "stories": 0
     }
@@ -5376,7 +5376,7 @@
     {
       "date": "2026-12-01",
       "posted": false,
-      "followers": 198,
+      "followers": 199,
       "stories": 0
     }
   ],
@@ -5939,7 +5939,7 @@
     {
       "date": "2026-12-01",
       "posted": false,
-      "followers": 10014,
+      "followers": 10019,
       "stories": 3
     }
   ],
