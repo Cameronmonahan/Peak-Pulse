@@ -978,9 +978,9 @@
     },
     {
       "date": "2026-12-01",
-      "posted": false,
+      "posted": true,
       "followers": 1305,
-      "stories": 0
+      "stories": 1
     }
   ],
   "marwooddesign": [
@@ -2973,7 +2973,7 @@
     {
       "date": "2026-12-01",
       "posted": false,
-      "followers": 4515,
+      "followers": 4516,
       "stories": 0
     }
   ],
@@ -5938,9 +5938,9 @@
     },
     {
       "date": "2026-12-01",
-      "posted": false,
-      "followers": 10019,
-      "stories": 3
+      "posted": true,
+      "followers": 10027,
+      "stories": 4
     }
   ],
   "ventisalesgroup_finsta": [
