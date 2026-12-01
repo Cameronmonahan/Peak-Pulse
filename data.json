@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:07:33.000Z",
+  "generatedAt": "2026-12-01T04:22:19.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -18,8 +18,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17913,
-      "deltaToday": 4,
+      "followers": 17915,
+      "deltaToday": 6,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -65,8 +65,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1302,
-      "deltaToday": 0,
+      "followers": 1303,
+      "deltaToday": 1,
       "engagementRate": 0.25,
       "postDates": [
         "2026-11-30T12:00:00.000Z"
@@ -138,8 +138,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 9967,
-      "deltaToday": 47,
+      "followers": 9975,
+      "deltaToday": 55,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z"
