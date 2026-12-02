@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:10:44.000Z",
+  "generatedAt": "2026-12-02T00:09:05.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4516,
-      "deltaToday": 1,
+      "followers": 4517,
+      "deltaToday": 2,
       "engagementRate": 0.56,
       "postDates": [
         "2026-11-30T12:00:00.000Z"
@@ -65,8 +65,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1305,
-      "deltaToday": 2,
+      "followers": 1306,
+      "deltaToday": 3,
       "engagementRate": 0.25,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
@@ -81,7 +81,8 @@
       "deltaToday": 0,
       "engagementRate": 0.37,
       "postDates": [
-        "2026-11-30T12:00:00.000Z"
+        "2026-11-30T12:00:00.000Z",
+        "2026-12-01T12:00:00.000Z"
       ]
     },
     "marwooddesign": {
@@ -104,7 +105,8 @@
       "deltaToday": 0,
       "engagementRate": 3.53,
       "postDates": [
-        "2026-11-30T12:00:00.000Z"
+        "2026-11-30T12:00:00.000Z",
+        "2026-12-01T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
@@ -140,8 +142,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10027,
-      "deltaToday": 52,
+      "followers": 10036,
+      "deltaToday": 61,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
