@@ -489,7 +489,7 @@
     {
       "date": "2026-12-02",
       "posted": false,
-      "followers": 5092,
+      "followers": 5091,
       "stories": 0
     }
   ],
@@ -1507,7 +1507,7 @@
     {
       "date": "2026-12-02",
       "posted": false,
-      "followers": 10630,
+      "followers": 10632,
       "stories": 0
     }
   ],
@@ -3008,8 +3008,8 @@
     },
     {
       "date": "2026-12-02",
-      "posted": false,
-      "followers": 4516,
+      "posted": true,
+      "followers": 4515,
       "stories": 0
     }
   ],
@@ -3439,7 +3439,7 @@
     {
       "date": "2026-12-02",
       "posted": false,
-      "followers": 17911,
+      "followers": 17910,
       "stories": 0
     }
   ],
@@ -6019,7 +6019,7 @@
     {
       "date": "2026-12-02",
       "posted": false,
-      "followers": 10079,
+      "followers": 10084,
       "stories": 0
     }
   ],
