@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:51:36.000Z",
+  "generatedAt": "2026-12-03T17:34:02.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -19,8 +19,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17910,
-      "deltaToday": -1,
+      "followers": 17911,
+      "deltaToday": 0,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -73,7 +73,8 @@
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-01T12:00:00.000Z",
-        "2026-12-02T12:00:00.000Z"
+        "2026-12-02T12:00:00.000Z",
+        "2026-12-03T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -86,7 +87,8 @@
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-01T12:00:00.000Z",
-        "2026-12-02T12:00:00.000Z"
+        "2026-12-02T12:00:00.000Z",
+        "2026-12-03T12:00:00.000Z"
       ]
     },
     "marwooddesign": {
@@ -149,8 +151,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10137,
-      "deltaToday": 16,
+      "followers": 10144,
+      "deltaToday": 23,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
