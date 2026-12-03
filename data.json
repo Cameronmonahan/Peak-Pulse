@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:41:29.000Z",
+  "generatedAt": "2026-12-03T04:06:44.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -28,8 +28,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1980,
-      "deltaToday": 0,
+      "followers": 1979,
+      "deltaToday": -1,
       "engagementRate": 22.65,
       "postDates": []
     },
@@ -93,8 +93,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10632,
-      "deltaToday": 1,
+      "followers": 10631,
+      "deltaToday": 0,
       "engagementRate": 0.1,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
@@ -140,8 +140,8 @@
       "name": "The Nano Nature",
       "handle": "the.nano.nature",
       "platform": "tiktok",
-      "followers": 802,
-      "deltaToday": 2,
+      "followers": 801,
+      "deltaToday": 1,
       "engagementRate": 29.5,
       "postDates": []
     },
@@ -149,8 +149,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10104,
-      "deltaToday": 53,
+      "followers": 10121,
+      "deltaToday": 70,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
