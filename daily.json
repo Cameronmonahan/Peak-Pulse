@@ -3081,8 +3081,8 @@
     {
       "date": "2026-12-04",
       "posted": true,
-      "followers": 4516,
-      "stories": 0
+      "followers": 4517,
+      "stories": 1
     }
   ],
   "peakexposuremedia": [
@@ -3522,8 +3522,8 @@
     },
     {
       "date": "2026-12-04",
-      "posted": false,
-      "followers": 17914,
+      "posted": true,
+      "followers": 17913,
       "stories": 0
     }
   ],
@@ -6179,7 +6179,7 @@
     {
       "date": "2026-12-04",
       "posted": true,
-      "followers": 10190,
+      "followers": 10199,
       "stories": 3
     }
   ],
