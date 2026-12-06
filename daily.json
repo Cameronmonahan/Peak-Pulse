@@ -1562,7 +1562,7 @@
       "date": "2026-12-05",
       "posted": true,
       "followers": 10631,
-      "stories": 2
+      "stories": 3
     }
   ],
   "ventisalesgroup": [
@@ -3117,7 +3117,7 @@
     {
       "date": "2026-12-05",
       "posted": false,
-      "followers": 4512,
+      "followers": 4513,
       "stories": 0
     }
   ],
@@ -4062,7 +4062,7 @@
     {
       "date": "2026-12-05",
       "posted": false,
-      "followers": 1979,
+      "followers": 1978,
       "stories": 0
     }
   ],
@@ -6259,8 +6259,8 @@
     {
       "date": "2026-12-05",
       "posted": true,
-      "followers": 10264,
-      "stories": 4
+      "followers": 10280,
+      "stories": 5
     }
   ],
   "ventisalesgroup_finsta": [
@@ -6485,6 +6485,11 @@
       "date": "2026-12-04",
       "reels": 0,
       "photos": 0
+    },
+    {
+      "date": "2026-12-05",
+      "reels": 0,
+      "photos": 0
     }
   ],
   "legacyflooringsd_finsta": [
@@ -6705,6 +6710,11 @@
     },
     {
       "date": "2026-12-04",
+      "reels": 6,
+      "photos": 4
+    },
+    {
+      "date": "2026-12-05",
       "reels": 6,
       "photos": 4
     }
@@ -6931,6 +6941,11 @@
       "date": "2026-12-04",
       "reels": 3,
       "photos": 3
+    },
+    {
+      "date": "2026-12-05",
+      "reels": 3,
+      "photos": 3
     }
   ],
   "louiehamner_finsta": [
@@ -7155,6 +7170,11 @@
       "date": "2026-12-04",
       "reels": 2,
       "photos": 5
+    },
+    {
+      "date": "2026-12-05",
+      "reels": 2,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -7370,6 +7390,11 @@
     },
     {
       "date": "2026-12-04",
+      "reels": 2,
+      "photos": 2
+    },
+    {
+      "date": "2026-12-05",
       "reels": 2,
       "photos": 2
     }
@@ -7590,6 +7615,11 @@
       "date": "2026-12-04",
       "reels": 2,
       "photos": 7
+    },
+    {
+      "date": "2026-12-05",
+      "reels": 2,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -7807,6 +7837,11 @@
     },
     {
       "date": "2026-12-04",
+      "reels": 0,
+      "photos": 0
+    },
+    {
+      "date": "2026-12-05",
       "reels": 0,
       "photos": 0
     }
