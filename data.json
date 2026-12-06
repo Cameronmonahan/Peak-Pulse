@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:04:35.000Z",
+  "generatedAt": "2026-12-06T19:33:08.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -13,15 +13,16 @@
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-02T12:00:00.000Z",
-        "2026-12-04T12:00:00.000Z"
+        "2026-12-04T12:00:00.000Z",
+        "2026-12-06T12:00:00.000Z"
       ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17919,
-      "deltaToday": 6,
+      "followers": 17920,
+      "deltaToday": 7,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-04T12:00:00.000Z"
@@ -40,8 +41,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 203,
-      "deltaToday": 1,
+      "followers": 204,
+      "deltaToday": 2,
       "engagementRate": 9.65,
       "postDates": []
     },
@@ -64,7 +65,8 @@
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-02T12:00:00.000Z",
-        "2026-12-04T12:00:00.000Z"
+        "2026-12-04T12:00:00.000Z",
+        "2026-12-06T12:00:00.000Z"
       ]
     },
     "legacyflooringsd": {
@@ -124,15 +126,16 @@
         "2026-11-30T12:00:00.000Z",
         "2026-12-01T12:00:00.000Z",
         "2026-12-02T12:00:00.000Z",
-        "2026-12-04T12:00:00.000Z"
+        "2026-12-04T12:00:00.000Z",
+        "2026-12-06T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 927,
-      "deltaToday": 2,
+      "followers": 926,
+      "deltaToday": 1,
       "engagementRate": 2.72,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
@@ -163,8 +166,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10309,
-      "deltaToday": 29,
+      "followers": 10323,
+      "deltaToday": 43,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
