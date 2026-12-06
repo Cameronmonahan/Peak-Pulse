@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:35:40.000Z",
+  "generatedAt": "2026-12-06T04:19:52.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4512,
-      "deltaToday": -5,
+      "followers": 4513,
+      "deltaToday": -4,
       "engagementRate": 0.56,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
@@ -31,8 +31,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1979,
-      "deltaToday": 0,
+      "followers": 1978,
+      "deltaToday": -1,
       "engagementRate": 22.65,
       "postDates": []
     },
@@ -162,8 +162,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10264,
-      "deltaToday": 55,
+      "followers": 10280,
+      "deltaToday": 71,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
