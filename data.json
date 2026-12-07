@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:03:27.000Z",
+  "generatedAt": "2026-12-07T14:34:58.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -21,11 +21,12 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17921,
-      "deltaToday": 8,
+      "followers": 17922,
+      "deltaToday": 9,
       "engagementRate": 0.43,
       "postDates": [
-        "2026-12-04T12:00:00.000Z"
+        "2026-12-04T12:00:00.000Z",
+        "2026-12-06T12:00:00.000Z"
       ]
     },
     "thenanonature": {
