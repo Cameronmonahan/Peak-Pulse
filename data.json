@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:31:48.000Z",
+  "generatedAt": "2026-12-07T19:30:09.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -19,7 +19,9 @@
       "followers": 17923,
       "deltaToday": 1,
       "engagementRate": 0.43,
-      "postDates": []
+      "postDates": [
+        "2026-12-07T12:00:00.000Z"
+      ]
     },
     "thenanonature": {
       "name": "The Nano Nature",
@@ -95,7 +97,9 @@
       "followers": 117,
       "deltaToday": 0,
       "engagementRate": 3.59,
-      "postDates": []
+      "postDates": [
+        "2026-12-07T12:00:00.000Z"
+      ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
@@ -128,8 +132,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10350,
-      "deltaToday": 15,
+      "followers": 10356,
+      "deltaToday": 21,
       "engagementRate": 1.76,
       "postDates": []
     }
