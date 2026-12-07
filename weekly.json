@@ -47,6 +47,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 0.28
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 0.21
     }
   ],
   "legacyflooringsd": [
@@ -93,6 +97,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 0.25
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 0.34
     }
   ],
   "marwooddesign": [
@@ -138,6 +146,10 @@
     },
     {
       "weekStart": "2026-11-23",
+      "engagementRate": 0.1
+    },
+    {
+      "weekStart": "2026-11-30",
       "engagementRate": 0.1
     }
   ],
@@ -189,6 +201,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 3.53
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 3.59
     }
   ],
   "guide_n_gallop": [
@@ -239,6 +255,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 2.72
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 2.1
     }
   ],
   "louiehamner": [
@@ -289,6 +309,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 0.56
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 0.36
     }
   ],
   "built.bykate": [
@@ -359,6 +383,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 22.65
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 22.67
     }
   ],
   "diamondstrengthandwellness": [
@@ -389,6 +417,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 9.65
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 9.51
     }
   ],
   "paragon_custom_const": [
@@ -419,6 +451,10 @@
     {
       "weekStart": "2026-11-23",
       "engagementRate": 41.67
+    },
+    {
+      "weekStart": "2026-11-30",
+      "engagementRate": 42.08
     }
   ],
   "the.nano.nature": [
@@ -448,6 +484,10 @@
     },
     {
       "weekStart": "2026-11-23",
+      "engagementRate": 29.5
+    },
+    {
+      "weekStart": "2026-11-30",
       "engagementRate": 29.5
     }
   ],
