@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:07:49.000Z",
+  "generatedAt": "2026-12-07T03:18:26.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -9,7 +9,7 @@
       "platform": "instagram",
       "followers": 4513,
       "deltaToday": 0,
-      "engagementRate": 0.56,
+      "engagementRate": 0.36,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-02T12:00:00.000Z",
@@ -34,7 +34,7 @@
       "platform": "instagram",
       "followers": 1977,
       "deltaToday": -1,
-      "engagementRate": 22.65,
+      "engagementRate": 22.67,
       "postDates": []
     },
     "diamondstrengthandwellness": {
@@ -43,7 +43,7 @@
       "platform": "instagram",
       "followers": 204,
       "deltaToday": 2,
-      "engagementRate": 9.65,
+      "engagementRate": 9.51,
       "postDates": []
     },
     "diamondstrengthandwellness_fb": {
@@ -61,7 +61,7 @@
       "platform": "instagram",
       "followers": 5093,
       "deltaToday": -1,
-      "engagementRate": 0.28,
+      "engagementRate": 0.21,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-02T12:00:00.000Z",
@@ -75,7 +75,7 @@
       "platform": "instagram",
       "followers": 1307,
       "deltaToday": 0,
-      "engagementRate": 0.25,
+      "engagementRate": 0.34,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-01T12:00:00.000Z",
@@ -122,7 +122,7 @@
       "platform": "instagram",
       "followers": 117,
       "deltaToday": 0,
-      "engagementRate": 3.53,
+      "engagementRate": 3.59,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-01T12:00:00.000Z",
@@ -137,7 +137,7 @@
       "platform": "instagram",
       "followers": 926,
       "deltaToday": 1,
-      "engagementRate": 2.72,
+      "engagementRate": 2.1,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
         "2026-12-02T12:00:00.000Z",
@@ -151,7 +151,7 @@
       "platform": "tiktok",
       "followers": 48,
       "deltaToday": 0,
-      "engagementRate": 41.67,
+      "engagementRate": 42.08,
       "postDates": []
     },
     "the.nano.nature": {
