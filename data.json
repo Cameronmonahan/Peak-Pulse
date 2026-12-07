@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:35:18.000Z",
+  "generatedAt": "2026-12-07T17:31:48.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4513,
-      "deltaToday": 0,
+      "followers": 4511,
+      "deltaToday": -2,
       "engagementRate": 0.36,
       "postDates": []
     },
@@ -16,8 +16,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17922,
-      "deltaToday": 0,
+      "followers": 17923,
+      "deltaToday": 1,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -52,8 +52,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5093,
-      "deltaToday": 0,
+      "followers": 5091,
+      "deltaToday": -2,
       "engagementRate": 0.21,
       "postDates": []
     },
@@ -64,7 +64,9 @@
       "followers": 1309,
       "deltaToday": 1,
       "engagementRate": 0.34,
-      "postDates": []
+      "postDates": [
+        "2026-12-07T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd_fb": {
       "name": "Legacy Flooring",
@@ -73,7 +75,9 @@
       "followers": 482,
       "deltaToday": 0,
       "engagementRate": 0.37,
-      "postDates": []
+      "postDates": [
+        "2026-12-07T12:00:00.000Z"
+      ]
     },
     "marwooddesign": {
       "name": "Marwood Premium Cabinetry",
@@ -124,8 +128,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10339,
-      "deltaToday": 4,
+      "followers": 10350,
+      "deltaToday": 15,
       "engagementRate": 1.76,
       "postDates": []
     }
