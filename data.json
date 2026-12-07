@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:32:28.000Z",
+  "generatedAt": "2026-12-07T00:07:49.000Z",
   "weekStart": "2026-11-30T07:00:00.000Z",
   "weekEnd": "2026-12-06T07:00:00.000Z",
   "accounts": {
@@ -112,7 +112,8 @@
         "2026-12-02T12:00:00.000Z",
         "2026-12-03T12:00:00.000Z",
         "2026-12-04T12:00:00.000Z",
-        "2026-12-05T12:00:00.000Z"
+        "2026-12-05T12:00:00.000Z",
+        "2026-12-06T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -166,8 +167,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10323,
-      "deltaToday": 43,
+      "followers": 10327,
+      "deltaToday": 47,
       "engagementRate": 1.76,
       "postDates": [
         "2026-11-30T12:00:00.000Z",
