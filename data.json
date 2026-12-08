@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:03:25.000Z",
+  "generatedAt": "2026-12-08T15:09:21.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,7 +7,7 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4512,
+      "followers": 4511,
       "deltaToday": -1,
       "engagementRate": 0.36,
       "postDates": []
@@ -16,8 +16,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17922,
-      "deltaToday": 0,
+      "followers": 17919,
+      "deltaToday": -3,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -27,8 +27,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1977,
-      "deltaToday": 0,
+      "followers": 1976,
+      "deltaToday": -1,
       "engagementRate": 22.67,
       "postDates": []
     },
@@ -54,7 +54,7 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5090,
+      "followers": 5087,
       "deltaToday": -3,
       "engagementRate": 0.21,
       "postDates": []
@@ -64,7 +64,7 @@
       "handle": "legacyflooringsd",
       "platform": "instagram",
       "followers": 1309,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 0.34,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -108,7 +108,7 @@
       "handle": "guide_n_gallop",
       "platform": "instagram",
       "followers": 930,
-      "deltaToday": 4,
+      "deltaToday": 0,
       "engagementRate": 2.1,
       "postDates": []
     },
@@ -134,8 +134,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10373,
-      "deltaToday": 38,
+      "followers": 10418,
+      "deltaToday": 45,
       "engagementRate": 1.76,
       "postDates": []
     }
