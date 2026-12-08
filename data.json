@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:32:16.000Z",
+  "generatedAt": "2026-12-08T04:03:25.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4511,
-      "deltaToday": -2,
+      "followers": 4512,
+      "deltaToday": -1,
       "engagementRate": 0.36,
       "postDates": []
     },
@@ -107,8 +107,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 928,
-      "deltaToday": 2,
+      "followers": 930,
+      "deltaToday": 4,
       "engagementRate": 2.1,
       "postDates": []
     },
@@ -134,8 +134,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10362,
-      "deltaToday": 27,
+      "followers": 10373,
+      "deltaToday": 38,
       "engagementRate": 1.76,
       "postDates": []
     }
