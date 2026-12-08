@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:33:34.000Z",
+  "generatedAt": "2026-12-08T19:32:23.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -10,7 +10,9 @@
       "followers": 4511,
       "deltaToday": -1,
       "engagementRate": 0.36,
-      "postDates": []
+      "postDates": [
+        "2026-12-08T12:00:00.000Z"
+      ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
@@ -57,7 +59,9 @@
       "followers": 5087,
       "deltaToday": -3,
       "engagementRate": 0.21,
-      "postDates": []
+      "postDates": [
+        "2026-12-08T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd": {
       "name": "Legacy Flooring",
@@ -67,7 +71,8 @@
       "deltaToday": 0,
       "engagementRate": 0.34,
       "postDates": [
-        "2026-12-07T12:00:00.000Z"
+        "2026-12-07T12:00:00.000Z",
+        "2026-12-08T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -90,15 +95,16 @@
       "deltaToday": 0,
       "engagementRate": 0.1,
       "postDates": [
-        "2026-12-07T12:00:00.000Z"
+        "2026-12-07T12:00:00.000Z",
+        "2026-12-08T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
       "name": "Venti Sales Group",
       "handle": "ventisalesgroup",
       "platform": "instagram",
-      "followers": 117,
-      "deltaToday": 0,
+      "followers": 116,
+      "deltaToday": -1,
       "engagementRate": 3.59,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -137,10 +143,12 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10427,
-      "deltaToday": 54,
+      "followers": 10445,
+      "deltaToday": 72,
       "engagementRate": 1.76,
-      "postDates": []
+      "postDates": [
+        "2026-12-08T12:00:00.000Z"
+      ]
     }
   }
 }
