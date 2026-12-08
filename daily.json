@@ -2697,9 +2697,9 @@
     },
     {
       "date": "2026-12-08",
-      "posted": false,
+      "posted": true,
       "followers": 930,
-      "stories": 0
+      "stories": 1
     }
   ],
   "louiehamner": [
@@ -5485,7 +5485,7 @@
     },
     {
       "date": "2026-12-08",
-      "posted": false,
+      "posted": true,
       "followers": 482
     }
   ],
@@ -6499,8 +6499,8 @@
     {
       "date": "2026-12-08",
       "posted": false,
-      "followers": 10418,
-      "stories": 0
+      "followers": 10427,
+      "stories": 1
     }
   ],
   "ventisalesgroup_finsta": [
