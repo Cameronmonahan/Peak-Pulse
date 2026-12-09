@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:08:51.000Z",
+  "generatedAt": "2026-12-09T19:33:04.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -18,8 +18,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17920,
-      "deltaToday": 0,
+      "followers": 17921,
+      "deltaToday": 1,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -56,8 +56,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5085,
-      "deltaToday": -2,
+      "followers": 5086,
+      "deltaToday": -1,
       "engagementRate": 0.21,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
@@ -80,12 +80,13 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd_fb",
       "platform": "facebook",
-      "followers": 482,
-      "deltaToday": 0,
+      "followers": 483,
+      "deltaToday": 1,
       "engagementRate": 0.37,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z"
+        "2026-12-08T12:00:00.000Z",
+        "2026-12-09T12:00:00.000Z"
       ]
     },
     "marwooddesign": {
@@ -117,8 +118,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 930,
-      "deltaToday": 0,
+      "followers": 931,
+      "deltaToday": 1,
       "engagementRate": 2.1,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
@@ -146,11 +147,12 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10627,
-      "deltaToday": 70,
+      "followers": 10645,
+      "deltaToday": 88,
       "engagementRate": 1.76,
       "postDates": [
-        "2026-12-08T12:00:00.000Z"
+        "2026-12-08T12:00:00.000Z",
+        "2026-12-09T12:00:00.000Z"
       ]
     }
   }
