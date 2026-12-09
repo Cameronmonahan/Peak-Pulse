@@ -2191,7 +2191,7 @@
     },
     {
       "date": "2026-12-09",
-      "posted": false,
+      "posted": true,
       "followers": 118,
       "stories": 0
     }
@@ -3734,7 +3734,7 @@
       "date": "2026-12-09",
       "posted": false,
       "followers": 17921,
-      "stories": 1
+      "stories": 2
     }
   ],
   "thenanonature": [
@@ -6579,7 +6579,7 @@
     {
       "date": "2026-12-09",
       "posted": true,
-      "followers": 10645,
+      "followers": 10659,
       "stories": 2
     }
   ],
