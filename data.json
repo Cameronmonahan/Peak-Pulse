@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:36:56.000Z",
+  "generatedAt": "2026-12-09T17:08:51.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -72,7 +72,8 @@
       "engagementRate": 0.34,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z"
+        "2026-12-08T12:00:00.000Z",
+        "2026-12-09T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -96,15 +97,16 @@
       "engagementRate": 0.1,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z"
+        "2026-12-08T12:00:00.000Z",
+        "2026-12-09T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
       "name": "Venti Sales Group",
       "handle": "ventisalesgroup",
       "platform": "instagram",
-      "followers": 116,
-      "deltaToday": 0,
+      "followers": 118,
+      "deltaToday": 2,
       "engagementRate": 3.59,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -144,8 +146,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10601,
-      "deltaToday": 44,
+      "followers": 10627,
+      "deltaToday": 70,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
