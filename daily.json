@@ -531,7 +531,7 @@
     {
       "date": "2026-12-09",
       "posted": false,
-      "followers": 5085,
+      "followers": 5086,
       "stories": 0
     }
   ],
@@ -2728,7 +2728,7 @@
     {
       "date": "2026-12-09",
       "posted": false,
-      "followers": 930,
+      "followers": 931,
       "stories": 1
     }
   ],
@@ -3733,8 +3733,8 @@
     {
       "date": "2026-12-09",
       "posted": false,
-      "followers": 17920,
-      "stories": 0
+      "followers": 17921,
+      "stories": 1
     }
   ],
   "thenanonature": [
@@ -5548,8 +5548,8 @@
     },
     {
       "date": "2026-12-09",
-      "posted": false,
-      "followers": 482
+      "posted": true,
+      "followers": 483
     }
   ],
   "diamondstrengthandwellness": [
@@ -6578,9 +6578,9 @@
     },
     {
       "date": "2026-12-09",
-      "posted": false,
-      "followers": 10627,
-      "stories": 1
+      "posted": true,
+      "followers": 10645,
+      "stories": 2
     }
   ],
   "ventisalesgroup_finsta": [
