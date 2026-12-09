@@ -1074,7 +1074,7 @@
     },
     {
       "date": "2026-12-09",
-      "posted": false,
+      "posted": true,
       "followers": 1309,
       "stories": 0
     }
@@ -1632,7 +1632,7 @@
     },
     {
       "date": "2026-12-09",
-      "posted": false,
+      "posted": true,
       "followers": 10627,
       "stories": 0
     }
@@ -2192,7 +2192,7 @@
     {
       "date": "2026-12-09",
       "posted": false,
-      "followers": 116,
+      "followers": 118,
       "stories": 0
     }
   ],
@@ -2729,7 +2729,7 @@
       "date": "2026-12-09",
       "posted": false,
       "followers": 930,
-      "stories": 0
+      "stories": 1
     }
   ],
   "louiehamner": [
@@ -6579,8 +6579,8 @@
     {
       "date": "2026-12-09",
       "posted": false,
-      "followers": 10601,
-      "stories": 0
+      "followers": 10627,
+      "stories": 1
     }
   ],
   "ventisalesgroup_finsta": [
