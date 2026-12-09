@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:04:14.000Z",
+  "generatedAt": "2026-12-09T14:36:56.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4511,
-      "deltaToday": -1,
+      "followers": 4509,
+      "deltaToday": -2,
       "engagementRate": 0.36,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
@@ -19,7 +19,7 @@
       "handle": "peakexposuremedia",
       "platform": "instagram",
       "followers": 17920,
-      "deltaToday": -2,
+      "deltaToday": 0,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -29,7 +29,7 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1976,
+      "followers": 1975,
       "deltaToday": -1,
       "engagementRate": 22.67,
       "postDates": []
@@ -56,8 +56,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5087,
-      "deltaToday": -3,
+      "followers": 5085,
+      "deltaToday": -2,
       "engagementRate": 0.21,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
@@ -91,8 +91,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10631,
-      "deltaToday": 1,
+      "followers": 10627,
+      "deltaToday": -4,
       "engagementRate": 0.1,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -104,7 +104,7 @@
       "handle": "ventisalesgroup",
       "platform": "instagram",
       "followers": 116,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 3.59,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -144,8 +144,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10557,
-      "deltaToday": 184,
+      "followers": 10601,
+      "deltaToday": 44,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
