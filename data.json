@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:38:58.000Z",
+  "generatedAt": "2026-12-10T17:09:00.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -38,8 +38,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 204,
-      "deltaToday": 0,
+      "followers": 205,
+      "deltaToday": 1,
       "engagementRate": 9.51,
       "postDates": []
     },
@@ -60,7 +60,8 @@
       "deltaToday": -3,
       "engagementRate": 0.21,
       "postDates": [
-        "2026-12-08T12:00:00.000Z"
+        "2026-12-08T12:00:00.000Z",
+        "2026-12-10T12:00:00.000Z"
       ]
     },
     "legacyflooringsd": {
@@ -99,7 +100,8 @@
       "postDates": [
         "2026-12-07T12:00:00.000Z",
         "2026-12-08T12:00:00.000Z",
-        "2026-12-09T12:00:00.000Z"
+        "2026-12-09T12:00:00.000Z",
+        "2026-12-10T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -148,8 +150,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10829,
-      "deltaToday": 105,
+      "followers": 10860,
+      "deltaToday": 136,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
