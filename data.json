@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:33:57.000Z",
+  "generatedAt": "2026-12-10T21:40:25.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4511,
-      "deltaToday": 0,
+      "followers": 4510,
+      "deltaToday": -1,
       "engagementRate": 0.36,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -154,8 +154,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10881,
-      "deltaToday": 157,
+      "followers": 10907,
+      "deltaToday": 183,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
