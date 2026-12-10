@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:04:55.000Z",
+  "generatedAt": "2026-12-10T00:33:17.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4509,
-      "deltaToday": -2,
+      "followers": 4510,
+      "deltaToday": -1,
       "engagementRate": 0.36,
       "postDates": [
         "2026-12-08T12:00:00.000Z"
@@ -106,8 +106,8 @@
       "name": "Venti Sales Group",
       "handle": "ventisalesgroup",
       "platform": "instagram",
-      "followers": 118,
-      "deltaToday": 2,
+      "followers": 119,
+      "deltaToday": 3,
       "engagementRate": 3.59,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -148,8 +148,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10659,
-      "deltaToday": 102,
+      "followers": 10685,
+      "deltaToday": 128,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
