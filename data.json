@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:40:25.000Z",
+  "generatedAt": "2026-12-11T00:09:04.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -39,8 +39,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 205,
-      "deltaToday": 1,
+      "followers": 206,
+      "deltaToday": 2,
       "engagementRate": 9.51,
       "postDates": []
     },
@@ -154,8 +154,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10907,
-      "deltaToday": 183,
+      "followers": 10924,
+      "deltaToday": 200,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
