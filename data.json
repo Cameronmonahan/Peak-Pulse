@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:09:04.000Z",
+  "generatedAt": "2026-12-11T04:12:04.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -19,8 +19,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17918,
-      "deltaToday": -3,
+      "followers": 17919,
+      "deltaToday": -2,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -57,8 +57,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5083,
-      "deltaToday": -3,
+      "followers": 5084,
+      "deltaToday": -2,
       "engagementRate": 0.21,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -154,8 +154,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 10924,
-      "deltaToday": 200,
+      "followers": 10950,
+      "deltaToday": 226,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
