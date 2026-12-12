@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:57:02.000Z",
+  "generatedAt": "2026-12-12T00:09:44.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -57,8 +57,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5085,
-      "deltaToday": 1,
+      "followers": 5086,
+      "deltaToday": 2,
       "engagementRate": 0.21,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -158,8 +158,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11033,
-      "deltaToday": 83,
+      "followers": 11043,
+      "deltaToday": 93,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
