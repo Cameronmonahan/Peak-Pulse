@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:12:32.000Z",
+  "generatedAt": "2026-12-12T14:36:33.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -8,7 +8,7 @@
       "handle": "louiehamner",
       "platform": "instagram",
       "followers": 4511,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 0.36,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -30,7 +30,7 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1974,
+      "followers": 1973,
       "deltaToday": -1,
       "engagementRate": 22.67,
       "postDates": []
@@ -58,7 +58,7 @@
       "handle": "paragon_custom_construction",
       "platform": "instagram",
       "followers": 5086,
-      "deltaToday": 2,
+      "deltaToday": 0,
       "engagementRate": 0.21,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -70,7 +70,7 @@
       "handle": "legacyflooringsd",
       "platform": "instagram",
       "followers": 1307,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 0.34,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -99,8 +99,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10631,
-      "deltaToday": 1,
+      "followers": 10629,
+      "deltaToday": -2,
       "engagementRate": 0.1,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -115,7 +115,7 @@
       "handle": "ventisalesgroup",
       "platform": "instagram",
       "followers": 120,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 3.59,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -129,7 +129,7 @@
       "handle": "guide_n_gallop",
       "platform": "instagram",
       "followers": 930,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 2.1,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -150,7 +150,7 @@
       "handle": "the.nano.nature",
       "platform": "tiktok",
       "followers": 801,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 29.5,
       "postDates": []
     },
@@ -158,8 +158,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11057,
-      "deltaToday": 107,
+      "followers": 11085,
+      "deltaToday": 28,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
