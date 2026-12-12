@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:36:33.000Z",
+  "generatedAt": "2026-12-12T17:03:40.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -62,7 +62,8 @@
       "engagementRate": 0.21,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z"
+        "2026-12-10T12:00:00.000Z",
+        "2026-12-12T12:00:00.000Z"
       ]
     },
     "legacyflooringsd": {
@@ -133,7 +134,8 @@
       "engagementRate": 2.1,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z"
+        "2026-12-10T12:00:00.000Z",
+        "2026-12-12T12:00:00.000Z"
       ]
     },
     "paragon_custom_const": {
@@ -158,8 +160,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11085,
-      "deltaToday": 28,
+      "followers": 11098,
+      "deltaToday": 41,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
