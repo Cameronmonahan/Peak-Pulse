@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:33:24.000Z",
+  "generatedAt": "2026-12-13T21:05:55.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -163,8 +163,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11180,
-      "deltaToday": 44,
+      "followers": 11185,
+      "deltaToday": 49,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
