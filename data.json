@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:36:20.000Z",
+  "generatedAt": "2026-12-13T00:34:01.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,12 +7,13 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4511,
-      "deltaToday": 0,
+      "followers": 4510,
+      "deltaToday": -1,
       "engagementRate": 0.36,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z"
+        "2026-12-10T12:00:00.000Z",
+        "2026-12-12T12:00:00.000Z"
       ]
     },
     "peakexposuremedia": {
@@ -70,8 +71,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1307,
-      "deltaToday": 0,
+      "followers": 1308,
+      "deltaToday": 1,
       "engagementRate": 0.34,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -161,8 +162,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11115,
-      "deltaToday": 58,
+      "followers": 11122,
+      "deltaToday": 65,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
