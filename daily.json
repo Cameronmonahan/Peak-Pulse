@@ -1704,7 +1704,7 @@
     },
     {
       "date": "2026-12-13",
-      "posted": false,
+      "posted": true,
       "followers": 10633,
       "stories": 0
     }
@@ -3901,7 +3901,7 @@
     {
       "date": "2026-12-13",
       "posted": false,
-      "followers": 17917,
+      "followers": 17918,
       "stories": 0
     }
   ],
@@ -6898,9 +6898,9 @@
     },
     {
       "date": "2026-12-13",
-      "posted": false,
-      "followers": 11168,
-      "stories": 0
+      "posted": true,
+      "followers": 11180,
+      "stories": 2
     }
   ],
   "ventisalesgroup_finsta": [
