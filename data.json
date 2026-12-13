@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:00:47.000Z",
+  "generatedAt": "2026-12-13T19:33:24.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -20,8 +20,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17917,
-      "deltaToday": -2,
+      "followers": 17918,
+      "deltaToday": -1,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-07T12:00:00.000Z"
@@ -110,7 +110,8 @@
         "2026-12-09T12:00:00.000Z",
         "2026-12-10T12:00:00.000Z",
         "2026-12-11T12:00:00.000Z",
-        "2026-12-12T12:00:00.000Z"
+        "2026-12-12T12:00:00.000Z",
+        "2026-12-13T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -162,13 +163,14 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11168,
-      "deltaToday": 32,
+      "followers": 11180,
+      "deltaToday": 44,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
         "2026-12-09T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z"
+        "2026-12-11T12:00:00.000Z",
+        "2026-12-13T12:00:00.000Z"
       ]
     }
   }
