@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:37:07.000Z",
+  "generatedAt": "2026-12-14T21:11:39.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -68,7 +68,9 @@
       "followers": 1308,
       "deltaToday": 0,
       "engagementRate": 0.31,
-      "postDates": []
+      "postDates": [
+        "2026-12-14T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd_fb": {
       "name": "Legacy Flooring",
@@ -106,7 +108,9 @@
       "followers": 930,
       "deltaToday": -1,
       "engagementRate": 1.27,
-      "postDates": []
+      "postDates": [
+        "2026-12-14T12:00:00.000Z"
+      ]
     },
     "paragon_custom_const": {
       "name": "Paragon Custom Homes",
@@ -130,8 +134,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11231,
-      "deltaToday": 21,
+      "followers": 11235,
+      "deltaToday": 25,
       "engagementRate": 3.2,
       "postDates": []
     }
