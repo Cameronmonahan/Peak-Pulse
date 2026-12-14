@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:05:55.000Z",
+  "generatedAt": "2026-12-14T00:36:18.000Z",
   "weekStart": "2026-12-07T07:00:00.000Z",
   "weekEnd": "2026-12-13T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4510,
-      "deltaToday": 0,
+      "followers": 4511,
+      "deltaToday": 1,
       "engagementRate": 0.36,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -31,8 +31,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1973,
-      "deltaToday": 0,
+      "followers": 1972,
+      "deltaToday": -1,
       "engagementRate": 22.67,
       "postDates": []
     },
@@ -71,8 +71,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1307,
-      "deltaToday": 0,
+      "followers": 1309,
+      "deltaToday": 2,
       "engagementRate": 0.34,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -86,8 +86,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd_fb",
       "platform": "facebook",
-      "followers": 484,
-      "deltaToday": 0,
+      "followers": 483,
+      "deltaToday": -1,
       "engagementRate": 0.37,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -101,8 +101,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10633,
-      "deltaToday": 2,
+      "followers": 10632,
+      "deltaToday": 1,
       "engagementRate": 0.1,
       "postDates": [
         "2026-12-07T12:00:00.000Z",
@@ -125,15 +125,16 @@
         "2026-12-07T12:00:00.000Z",
         "2026-12-08T12:00:00.000Z",
         "2026-12-09T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z"
+        "2026-12-11T12:00:00.000Z",
+        "2026-12-13T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 930,
-      "deltaToday": 0,
+      "followers": 931,
+      "deltaToday": 1,
       "engagementRate": 2.1,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
@@ -163,8 +164,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11185,
-      "deltaToday": 49,
+      "followers": 11193,
+      "deltaToday": 57,
       "engagementRate": 1.76,
       "postDates": [
         "2026-12-08T12:00:00.000Z",
