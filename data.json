@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:36:57.000Z",
+  "generatedAt": "2026-12-14T19:37:07.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -95,7 +95,9 @@
       "followers": 120,
       "deltaToday": 0,
       "engagementRate": 2.67,
-      "postDates": []
+      "postDates": [
+        "2026-12-14T12:00:00.000Z"
+      ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
