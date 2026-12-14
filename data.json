@@ -1,38 +1,32 @@
 {
-  "generatedAt": "2026-12-14T04:06:23.000Z",
-  "weekStart": "2026-12-07T07:00:00.000Z",
-  "weekEnd": "2026-12-13T07:00:00.000Z",
+  "generatedAt": "2026-12-14T14:37:23.000Z",
+  "weekStart": "2026-12-14T07:00:00.000Z",
+  "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
     "louiehamner": {
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4511,
+      "followers": 4512,
       "deltaToday": 1,
       "engagementRate": 0.94,
-      "postDates": [
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z",
-        "2026-12-12T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17918,
-      "deltaToday": -1,
+      "followers": 17915,
+      "deltaToday": -3,
       "engagementRate": 0.43,
-      "postDates": [
-        "2026-12-07T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "thenanonature": {
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
       "followers": 1972,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 22.73,
       "postDates": []
     },
@@ -40,8 +34,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 206,
-      "deltaToday": 0,
+      "followers": 207,
+      "deltaToday": 1,
       "engagementRate": 9.42,
       "postDates": []
     },
@@ -61,58 +55,34 @@
       "followers": 5086,
       "deltaToday": 0,
       "engagementRate": 0.29,
-      "postDates": [
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z",
-        "2026-12-12T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "legacyflooringsd": {
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
       "followers": 1308,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 0.31,
-      "postDates": [
-        "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-09T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "legacyflooringsd_fb": {
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd_fb",
       "platform": "facebook",
       "followers": 483,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 0.37,
-      "postDates": [
-        "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-09T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "marwooddesign": {
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
       "followers": 10632,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 0.16,
-      "postDates": [
-        "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-09T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z",
-        "2026-12-12T12:00:00.000Z",
-        "2026-12-13T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "ventisalesgroup": {
       "name": "Venti Sales Group",
@@ -121,26 +91,16 @@
       "followers": 120,
       "deltaToday": 0,
       "engagementRate": 2.67,
-      "postDates": [
-        "2026-12-07T12:00:00.000Z",
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-09T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z",
-        "2026-12-13T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
       "followers": 931,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 1.27,
-      "postDates": [
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-10T12:00:00.000Z",
-        "2026-12-12T12:00:00.000Z"
-      ]
+      "postDates": []
     },
     "paragon_custom_const": {
       "name": "Paragon Custom Homes",
@@ -156,7 +116,7 @@
       "handle": "the.nano.nature",
       "platform": "tiktok",
       "followers": 800,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 29.55,
       "postDates": []
     },
@@ -164,15 +124,10 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11210,
-      "deltaToday": 74,
+      "followers": 11221,
+      "deltaToday": 11,
       "engagementRate": 3.2,
-      "postDates": [
-        "2026-12-08T12:00:00.000Z",
-        "2026-12-09T12:00:00.000Z",
-        "2026-12-11T12:00:00.000Z",
-        "2026-12-13T12:00:00.000Z"
-      ]
+      "postDates": []
     }
   }
 }
