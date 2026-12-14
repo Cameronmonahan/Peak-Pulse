@@ -560,8 +560,8 @@
     },
     {
       "date": "2026-12-14",
-      "posted": false,
-      "followers": 5086,
+      "posted": true,
+      "followers": 5084,
       "stories": 0
     }
   ],
@@ -1723,7 +1723,7 @@
     {
       "date": "2026-12-14",
       "posted": false,
-      "followers": 10632,
+      "followers": 10633,
       "stories": 0
     }
   ],
@@ -2878,7 +2878,7 @@
     {
       "date": "2026-12-14",
       "posted": false,
-      "followers": 931,
+      "followers": 930,
       "stories": 0
     }
   ],
@@ -3436,13 +3436,13 @@
       "date": "2026-12-13",
       "posted": false,
       "followers": 4511,
-      "stories": 1
+      "stories": 2
     },
     {
       "date": "2026-12-14",
-      "posted": false,
-      "followers": 4512,
-      "stories": 4
+      "posted": true,
+      "followers": 4506,
+      "stories": 8
     }
   ],
   "peakexposuremedia": [
@@ -3943,7 +3943,7 @@
     {
       "date": "2026-12-14",
       "posted": false,
-      "followers": 17915,
+      "followers": 17918,
       "stories": 0
     }
   ],
@@ -4494,7 +4494,7 @@
     {
       "date": "2026-12-14",
       "posted": false,
-      "followers": 1972,
+      "followers": 1970,
       "stories": 0
     }
   ],
@@ -6974,13 +6974,13 @@
       "date": "2026-12-13",
       "posted": true,
       "followers": 11210,
-      "stories": 3
+      "stories": 4
     },
     {
       "date": "2026-12-14",
       "posted": false,
-      "followers": 11221,
-      "stories": 0
+      "followers": 11231,
+      "stories": 2
     }
   ],
   "ventisalesgroup_finsta": [
