@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:37:23.000Z",
+  "generatedAt": "2026-12-14T19:36:57.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -7,17 +7,19 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4512,
-      "deltaToday": 1,
+      "followers": 4506,
+      "deltaToday": -5,
       "engagementRate": 0.94,
-      "postDates": []
+      "postDates": [
+        "2026-12-14T12:00:00.000Z"
+      ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17915,
-      "deltaToday": -3,
+      "followers": 17918,
+      "deltaToday": 0,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -25,8 +27,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1972,
-      "deltaToday": 0,
+      "followers": 1970,
+      "deltaToday": -2,
       "engagementRate": 22.73,
       "postDates": []
     },
@@ -52,10 +54,12 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5086,
-      "deltaToday": 0,
+      "followers": 5084,
+      "deltaToday": -2,
       "engagementRate": 0.29,
-      "postDates": []
+      "postDates": [
+        "2026-12-14T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd": {
       "name": "Legacy Flooring",
@@ -79,8 +83,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10632,
-      "deltaToday": 0,
+      "followers": 10633,
+      "deltaToday": 1,
       "engagementRate": 0.16,
       "postDates": []
     },
@@ -97,8 +101,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 931,
-      "deltaToday": 0,
+      "followers": 930,
+      "deltaToday": -1,
       "engagementRate": 1.27,
       "postDates": []
     },
@@ -124,8 +128,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11221,
-      "deltaToday": 11,
+      "followers": 11231,
+      "deltaToday": 21,
       "engagementRate": 3.2,
       "postDates": []
     }
