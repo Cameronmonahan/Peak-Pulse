@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:32:57.000Z",
+  "generatedAt": "2026-12-15T21:04:08.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -81,7 +81,8 @@
       "deltaToday": 0,
       "engagementRate": 0.37,
       "postDates": [
-        "2026-12-14T12:00:00.000Z"
+        "2026-12-14T12:00:00.000Z",
+        "2026-12-15T12:00:00.000Z"
       ]
     },
     "marwooddesign": {
@@ -114,7 +115,8 @@
       "deltaToday": 0,
       "engagementRate": 1.27,
       "postDates": [
-        "2026-12-14T12:00:00.000Z"
+        "2026-12-14T12:00:00.000Z",
+        "2026-12-15T12:00:00.000Z"
       ]
     },
     "paragon_custom_const": {
@@ -139,8 +141,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11275,
-      "deltaToday": 23,
+      "followers": 11278,
+      "deltaToday": 26,
       "engagementRate": 3.2,
       "postDates": []
     }
