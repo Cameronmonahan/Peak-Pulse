@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:08:01.000Z",
+  "generatedAt": "2026-12-15T19:32:48.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -18,8 +18,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17918,
-      "deltaToday": 2,
+      "followers": 17917,
+      "deltaToday": 1,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -36,8 +36,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 207,
-      "deltaToday": 0,
+      "followers": 208,
+      "deltaToday": 1,
       "engagementRate": 9.42,
       "postDates": []
     },
@@ -54,8 +54,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5085,
-      "deltaToday": 0,
+      "followers": 5086,
+      "deltaToday": 1,
       "engagementRate": 0.29,
       "postDates": [
         "2026-12-14T12:00:00.000Z"
@@ -69,7 +69,8 @@
       "deltaToday": 0,
       "engagementRate": 0.31,
       "postDates": [
-        "2026-12-14T12:00:00.000Z"
+        "2026-12-14T12:00:00.000Z",
+        "2026-12-15T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -136,8 +137,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11267,
-      "deltaToday": 15,
+      "followers": 11275,
+      "deltaToday": 23,
       "engagementRate": 3.2,
       "postDates": []
     }
