@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:13:55.000Z",
+  "generatedAt": "2026-12-15T04:06:51.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4506,
-      "deltaToday": -5,
+      "followers": 4507,
+      "deltaToday": -4,
       "engagementRate": 0.94,
       "postDates": [
         "2026-12-14T12:00:00.000Z"
@@ -18,8 +18,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17917,
-      "deltaToday": -1,
+      "followers": 17916,
+      "deltaToday": -2,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -27,8 +27,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1970,
-      "deltaToday": -2,
+      "followers": 1969,
+      "deltaToday": -3,
       "engagementRate": 22.73,
       "postDates": []
     },
@@ -54,8 +54,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5084,
-      "deltaToday": -2,
+      "followers": 5085,
+      "deltaToday": -1,
       "engagementRate": 0.29,
       "postDates": [
         "2026-12-14T12:00:00.000Z"
@@ -65,8 +65,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1308,
-      "deltaToday": 0,
+      "followers": 1309,
+      "deltaToday": 1,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z"
@@ -136,8 +136,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11242,
-      "deltaToday": 32,
+      "followers": 11252,
+      "deltaToday": 42,
       "engagementRate": 3.2,
       "postDates": []
     }
