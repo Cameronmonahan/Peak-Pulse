@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:33:16.000Z",
+  "generatedAt": "2026-12-16T04:06:08.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -27,8 +27,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1970,
-      "deltaToday": 1,
+      "followers": 1969,
+      "deltaToday": 0,
       "engagementRate": 22.73,
       "postDates": []
     },
@@ -65,8 +65,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1309,
-      "deltaToday": 0,
+      "followers": 1310,
+      "deltaToday": 1,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -111,8 +111,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 931,
-      "deltaToday": 1,
+      "followers": 932,
+      "deltaToday": 2,
       "engagementRate": 1.27,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -141,8 +141,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11281,
-      "deltaToday": 29,
+      "followers": 11288,
+      "deltaToday": 36,
       "engagementRate": 3.2,
       "postDates": []
     }
