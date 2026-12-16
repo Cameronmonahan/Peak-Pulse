@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:33:49.000Z",
+  "generatedAt": "2026-12-16T19:33:32.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -11,7 +11,8 @@
       "deltaToday": -1,
       "engagementRate": 0.94,
       "postDates": [
-        "2026-12-14T12:00:00.000Z"
+        "2026-12-14T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "peakexposuremedia": {
@@ -36,8 +37,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 208,
-      "deltaToday": 0,
+      "followers": 209,
+      "deltaToday": 1,
       "engagementRate": 9.42,
       "postDates": []
     },
@@ -71,7 +72,8 @@
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
-        "2026-12-15T12:00:00.000Z"
+        "2026-12-15T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -90,11 +92,12 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10633,
-      "deltaToday": 2,
+      "followers": 10634,
+      "deltaToday": 3,
       "engagementRate": 0.16,
       "postDates": [
-        "2026-12-15T12:00:00.000Z"
+        "2026-12-15T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -118,7 +121,8 @@
       "engagementRate": 1.27,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
-        "2026-12-15T12:00:00.000Z"
+        "2026-12-15T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "paragon_custom_const": {
@@ -143,8 +147,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11311,
-      "deltaToday": 23,
+      "followers": 11312,
+      "deltaToday": 24,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z"
