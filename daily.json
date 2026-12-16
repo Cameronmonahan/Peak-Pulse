@@ -1147,7 +1147,7 @@
     {
       "date": "2026-12-15",
       "posted": true,
-      "followers": 1309,
+      "followers": 1310,
       "stories": 0
     }
   ],
@@ -2908,7 +2908,7 @@
     {
       "date": "2026-12-15",
       "posted": true,
-      "followers": 931,
+      "followers": 932,
       "stories": 0
     }
   ],
@@ -4542,7 +4542,7 @@
     {
       "date": "2026-12-15",
       "posted": false,
-      "followers": 1970,
+      "followers": 1969,
       "stories": 0
     }
   ],
@@ -7059,7 +7059,7 @@
     {
       "date": "2026-12-15",
       "posted": false,
-      "followers": 11281,
+      "followers": 11288,
       "stories": 4
     }
   ],
@@ -7335,6 +7335,11 @@
       "date": "2026-12-14",
       "reels": 0,
       "photos": 0
+    },
+    {
+      "date": "2026-12-15",
+      "reels": 0,
+      "photos": 0
     }
   ],
   "legacyflooringsd_finsta": [
@@ -7605,6 +7610,11 @@
     },
     {
       "date": "2026-12-14",
+      "reels": 5,
+      "photos": 5
+    },
+    {
+      "date": "2026-12-15",
       "reels": 5,
       "photos": 5
     }
@@ -7882,6 +7892,11 @@
       "date": "2026-12-14",
       "reels": 6,
       "photos": 5
+    },
+    {
+      "date": "2026-12-15",
+      "reels": 6,
+      "photos": 5
     }
   ],
   "louiehamner_finsta": [
@@ -8157,6 +8172,11 @@
       "date": "2026-12-14",
       "reels": 2,
       "photos": 5
+    },
+    {
+      "date": "2026-12-15",
+      "reels": 2,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -8422,6 +8442,11 @@
     },
     {
       "date": "2026-12-14",
+      "reels": 2,
+      "photos": 2
+    },
+    {
+      "date": "2026-12-15",
       "reels": 2,
       "photos": 2
     }
@@ -8692,6 +8717,11 @@
       "date": "2026-12-14",
       "reels": 7,
       "photos": 7
+    },
+    {
+      "date": "2026-12-15",
+      "reels": 7,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -8959,6 +8989,11 @@
     },
     {
       "date": "2026-12-14",
+      "reels": 0,
+      "photos": 0
+    },
+    {
+      "date": "2026-12-15",
       "reels": 0,
       "photos": 0
     }
