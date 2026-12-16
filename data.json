@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:36:16.000Z",
+  "generatedAt": "2026-12-16T17:33:49.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -18,8 +18,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17915,
-      "deltaToday": -2,
+      "followers": 17912,
+      "deltaToday": -5,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -58,15 +58,16 @@
       "deltaToday": -1,
       "engagementRate": 0.29,
       "postDates": [
-        "2026-12-14T12:00:00.000Z"
+        "2026-12-14T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "legacyflooringsd": {
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1310,
-      "deltaToday": 0,
+      "followers": 1311,
+      "deltaToday": 1,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -89,8 +90,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10631,
-      "deltaToday": 0,
+      "followers": 10633,
+      "deltaToday": 2,
       "engagementRate": 0.16,
       "postDates": [
         "2026-12-15T12:00:00.000Z"
@@ -104,7 +105,8 @@
       "deltaToday": -1,
       "engagementRate": 2.67,
       "postDates": [
-        "2026-12-14T12:00:00.000Z"
+        "2026-12-14T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
@@ -141,10 +143,12 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11306,
-      "deltaToday": 18,
+      "followers": 11311,
+      "deltaToday": 23,
       "engagementRate": 3.2,
-      "postDates": []
+      "postDates": [
+        "2026-12-16T12:00:00.000Z"
+      ]
     }
   }
 }
