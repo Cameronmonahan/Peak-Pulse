@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:06:11.000Z",
+  "generatedAt": "2026-12-17T00:07:27.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4510,
-      "deltaToday": -1,
+      "followers": 4511,
+      "deltaToday": 0,
       "engagementRate": 0.94,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -85,15 +85,16 @@
       "engagementRate": 0.37,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
-        "2026-12-15T12:00:00.000Z"
+        "2026-12-15T12:00:00.000Z",
+        "2026-12-16T12:00:00.000Z"
       ]
     },
     "marwooddesign": {
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10634,
-      "deltaToday": 3,
+      "followers": 10633,
+      "deltaToday": 2,
       "engagementRate": 0.16,
       "postDates": [
         "2026-12-15T12:00:00.000Z",
@@ -147,8 +148,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11319,
-      "deltaToday": 31,
+      "followers": 11323,
+      "deltaToday": 35,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z"
