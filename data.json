@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:06:19.000Z",
+  "generatedAt": "2026-12-17T14:36:47.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4511,
-      "deltaToday": 0,
+      "followers": 4510,
+      "deltaToday": -1,
       "engagementRate": 0.94,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -19,8 +19,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17912,
-      "deltaToday": -5,
+      "followers": 17911,
+      "deltaToday": -1,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -28,8 +28,8 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1969,
-      "deltaToday": 0,
+      "followers": 1968,
+      "deltaToday": -1,
       "engagementRate": 22.73,
       "postDates": []
     },
@@ -38,7 +38,7 @@
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
       "followers": 210,
-      "deltaToday": 2,
+      "deltaToday": 0,
       "engagementRate": 9.42,
       "postDates": []
     },
@@ -55,8 +55,8 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5086,
-      "deltaToday": -1,
+      "followers": 5087,
+      "deltaToday": 1,
       "engagementRate": 0.29,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -68,7 +68,7 @@
       "handle": "legacyflooringsd",
       "platform": "instagram",
       "followers": 1311,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -94,7 +94,7 @@
       "handle": "marwooddesign",
       "platform": "instagram",
       "followers": 10632,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 0.16,
       "postDates": [
         "2026-12-15T12:00:00.000Z",
@@ -105,8 +105,8 @@
       "name": "Venti Sales Group",
       "handle": "ventisalesgroup",
       "platform": "instagram",
-      "followers": 119,
-      "deltaToday": -1,
+      "followers": 120,
+      "deltaToday": 1,
       "engagementRate": 2.67,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -118,7 +118,7 @@
       "handle": "guide_n_gallop",
       "platform": "instagram",
       "followers": 934,
-      "deltaToday": 2,
+      "deltaToday": 0,
       "engagementRate": 1.27,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -148,8 +148,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11324,
-      "deltaToday": 36,
+      "followers": 11336,
+      "deltaToday": 12,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z"
