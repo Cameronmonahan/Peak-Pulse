@@ -6052,7 +6052,7 @@
     },
     {
       "date": "2026-12-17",
-      "posted": false,
+      "posted": true,
       "followers": 483
     }
   ],
@@ -7219,7 +7219,7 @@
     {
       "date": "2026-12-17",
       "posted": false,
-      "followers": 11349,
+      "followers": 11355,
       "stories": 2
     }
   ],
