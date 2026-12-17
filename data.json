@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:07:27.000Z",
+  "generatedAt": "2026-12-17T04:06:19.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -37,8 +37,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 209,
-      "deltaToday": 1,
+      "followers": 210,
+      "deltaToday": 2,
       "engagementRate": 9.42,
       "postDates": []
     },
@@ -93,8 +93,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10633,
-      "deltaToday": 2,
+      "followers": 10632,
+      "deltaToday": 1,
       "engagementRate": 0.16,
       "postDates": [
         "2026-12-15T12:00:00.000Z",
@@ -148,8 +148,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11323,
-      "deltaToday": 35,
+      "followers": 11324,
+      "deltaToday": 36,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z"
