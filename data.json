@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:40:17.000Z",
+  "generatedAt": "2026-12-18T21:40:25.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -23,7 +23,9 @@
       "followers": 17910,
       "deltaToday": 0,
       "engagementRate": 0.43,
-      "postDates": []
+      "postDates": [
+        "2026-12-17T12:00:00.000Z"
+      ]
     },
     "thenanonature": {
       "name": "The Nano Nature",
