@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:40:06.000Z",
+  "generatedAt": "2026-12-18T20:10:37.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -12,15 +12,16 @@
       "engagementRate": 0.94,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
-        "2026-12-16T12:00:00.000Z"
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17912,
-      "deltaToday": 2,
+      "followers": 17911,
+      "deltaToday": 1,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -75,7 +76,8 @@
         "2026-12-14T12:00:00.000Z",
         "2026-12-15T12:00:00.000Z",
         "2026-12-16T12:00:00.000Z",
-        "2026-12-17T12:00:00.000Z"
+        "2026-12-17T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -102,7 +104,8 @@
       "postDates": [
         "2026-12-15T12:00:00.000Z",
         "2026-12-16T12:00:00.000Z",
-        "2026-12-17T12:00:00.000Z"
+        "2026-12-17T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -114,7 +117,8 @@
       "engagementRate": 2.67,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
-        "2026-12-16T12:00:00.000Z"
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
@@ -127,7 +131,8 @@
       "postDates": [
         "2026-12-14T12:00:00.000Z",
         "2026-12-15T12:00:00.000Z",
-        "2026-12-16T12:00:00.000Z"
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     },
     "paragon_custom_const": {
@@ -152,11 +157,12 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11370,
-      "deltaToday": 13,
+      "followers": 11376,
+      "deltaToday": 19,
       "engagementRate": 3.2,
       "postDates": [
-        "2026-12-16T12:00:00.000Z"
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     }
   }
