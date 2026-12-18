@@ -4111,7 +4111,7 @@
     {
       "date": "2026-12-18",
       "posted": false,
-      "followers": 17911,
+      "followers": 17910,
       "stories": 0
     }
   ],
@@ -6115,7 +6115,7 @@
     },
     {
       "date": "2026-12-18",
-      "posted": false,
+      "posted": true,
       "followers": 483
     }
   ],
@@ -7299,7 +7299,7 @@
     {
       "date": "2026-12-18",
       "posted": true,
-      "followers": 11376,
+      "followers": 11377,
       "stories": 4
     }
   ],
