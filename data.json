@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:56:47.000Z",
+  "generatedAt": "2026-12-18T17:40:06.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -19,8 +19,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17913,
-      "deltaToday": 3,
+      "followers": 17912,
+      "deltaToday": 2,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -55,12 +55,13 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5088,
-      "deltaToday": 0,
+      "followers": 5087,
+      "deltaToday": -1,
       "engagementRate": 0.29,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
-        "2026-12-16T12:00:00.000Z"
+        "2026-12-16T12:00:00.000Z",
+        "2026-12-18T12:00:00.000Z"
       ]
     },
     "legacyflooringsd": {
@@ -120,8 +121,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 933,
-      "deltaToday": 0,
+      "followers": 934,
+      "deltaToday": 1,
       "engagementRate": 1.27,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -151,8 +152,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11368,
-      "deltaToday": 11,
+      "followers": 11370,
+      "deltaToday": 13,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z"
