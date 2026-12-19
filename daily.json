@@ -1812,9 +1812,9 @@
     },
     {
       "date": "2026-12-19",
-      "posted": false,
+      "posted": true,
       "followers": 10633,
-      "stories": 0
+      "stories": 4
     }
   ],
   "ventisalesgroup": [
