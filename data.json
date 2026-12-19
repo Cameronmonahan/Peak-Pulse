@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:08:31.000Z",
+  "generatedAt": "2026-12-19T15:07:14.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4510,
-      "deltaToday": 0,
+      "followers": 4506,
+      "deltaToday": -4,
       "engagementRate": 0.94,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -20,8 +20,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17910,
-      "deltaToday": 0,
+      "followers": 17907,
+      "deltaToday": -3,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-17T12:00:00.000Z"
@@ -31,7 +31,7 @@
       "name": "The Nano Nature",
       "handle": "thenanonature",
       "platform": "instagram",
-      "followers": 1965,
+      "followers": 1962,
       "deltaToday": -3,
       "engagementRate": 22.73,
       "postDates": []
@@ -59,7 +59,7 @@
       "handle": "paragon_custom_construction",
       "platform": "instagram",
       "followers": 5087,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 0.29,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -71,8 +71,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1312,
-      "deltaToday": 0,
+      "followers": 1311,
+      "deltaToday": -1,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -101,8 +101,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10631,
-      "deltaToday": -2,
+      "followers": 10633,
+      "deltaToday": 2,
       "engagementRate": 0.16,
       "postDates": [
         "2026-12-15T12:00:00.000Z",
@@ -116,7 +116,7 @@
       "handle": "ventisalesgroup",
       "platform": "instagram",
       "followers": 121,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 2.67,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -129,7 +129,7 @@
       "handle": "guide_n_gallop",
       "platform": "instagram",
       "followers": 934,
-      "deltaToday": 1,
+      "deltaToday": 0,
       "engagementRate": 1.27,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -152,7 +152,7 @@
       "handle": "the.nano.nature",
       "platform": "tiktok",
       "followers": 800,
-      "deltaToday": -1,
+      "deltaToday": 0,
       "engagementRate": 29.55,
       "postDates": []
     },
@@ -160,8 +160,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11380,
-      "deltaToday": 23,
+      "followers": 11396,
+      "deltaToday": 16,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z",
