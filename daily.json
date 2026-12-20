@@ -596,7 +596,7 @@
     },
     {
       "date": "2026-12-20",
-      "posted": false,
+      "posted": true,
       "followers": 5084,
       "stories": 0
     }
@@ -3658,7 +3658,7 @@
       "date": "2026-12-20",
       "posted": false,
       "followers": 4502,
-      "stories": 0
+      "stories": 1
     }
   ],
   "peakexposuremedia": [
@@ -4195,7 +4195,7 @@
     {
       "date": "2026-12-20",
       "posted": false,
-      "followers": 17904,
+      "followers": 17903,
       "stories": 0
     }
   ],
@@ -7459,8 +7459,8 @@
     {
       "date": "2026-12-20",
       "posted": false,
-      "followers": 11428,
-      "stories": 0
+      "followers": 11431,
+      "stories": 1
     }
   ],
   "ventisalesgroup_finsta": [
