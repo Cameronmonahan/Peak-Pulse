@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:09:22.000Z",
+  "generatedAt": "2026-12-20T04:09:47.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4507,
-      "deltaToday": -3,
+      "followers": 4506,
+      "deltaToday": -4,
       "engagementRate": 0.94,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
@@ -20,8 +20,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17907,
-      "deltaToday": -3,
+      "followers": 17905,
+      "deltaToday": -5,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-17T12:00:00.000Z"
@@ -161,8 +161,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11414,
-      "deltaToday": 34,
+      "followers": 11416,
+      "deltaToday": 36,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z",
