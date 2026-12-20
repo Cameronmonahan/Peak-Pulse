@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:33:16.000Z",
+  "generatedAt": "2026-12-20T21:33:46.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -21,8 +21,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17903,
-      "deltaToday": -2,
+      "followers": 17904,
+      "deltaToday": -1,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-17T12:00:00.000Z"
@@ -166,13 +166,14 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11434,
-      "deltaToday": 18,
+      "followers": 11439,
+      "deltaToday": 23,
       "engagementRate": 3.2,
       "postDates": [
         "2026-12-16T12:00:00.000Z",
         "2026-12-18T12:00:00.000Z",
-        "2026-12-19T12:00:00.000Z"
+        "2026-12-19T12:00:00.000Z",
+        "2026-12-20T12:00:00.000Z"
       ]
     },
     "peakracefilms": {
