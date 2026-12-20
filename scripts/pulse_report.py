@@ -302,30 +302,50 @@ def rebuild_data_entry(data, daily, weekly, handle, meta, mon, sun):
 
 # ---------------------------------------------------------------- checklist
 def print_checklist(clients):
-    """Every ACTIVE account to check, with the key to file it under. Clients added
+    """Every account to check (active clients + past clients for 12 months after archivedOn), with the key to file it under. Clients added
     from the dashboard's "+ Add client" button show up here automatically."""
-    active = [c for c in clients if not c.get("archived")]
-    ig, fb, tt, fin, gaps = [], [], [], [], []
-    for c in active:
-        ig.append(f"  @{c['handle']:<32} {c['name']}  ->  handle \"{c['handle']}\"")
+    today = datetime.now(TZ).date()
+    active, past, dropped, gaps = [], [], [], []
+    for c in clients:
+        if not c.get("archived"):
+            active.append(c); continue
+        # Past clients stay on the checklist for 12 months after they moved to Past Clients.
+        try:
+            since = _date.fromisoformat(c.get("archivedOn", ""))
+        except ValueError:
+            since = None
+        if since is None:
+            gaps.append(f"  {c['name']}: past client with no archivedOn date; still checked until one is set")
+            past.append((c, None))
+        elif today < _date(since.year + 1, since.month, min(since.day, 28) if since.month == 2 else since.day):
+            past.append((c, _date(since.year + 1, since.month, min(since.day, 28) if since.month == 2 else since.day)))
+        else:
+            dropped.append(c["name"])
+    tracked = [(c, None) for c in active] + past
+    ig, fb, tt, fin = [], [], [], []
+    for c, until in tracked:
+        tag = f"  [past client, track until {until:%b %-d, %Y}]" if until else ("  [past client]" if c.get("archived") else "")
+        ig.append(f"  @{c['handle']:<32} {c['name']}  ->  handle \"{c['handle']}\"{tag}")
         if c.get("facebookHandle"):
             where = c.get("facebookPage") or f"{c['name']} Facebook page"
-            fb.append(f"  {where}  ->  handle \"{c['facebookHandle']}\"")
+            fb.append(f"  {where}  ->  handle \"{c['facebookHandle']}\"{tag}")
         t = c.get("tiktokHandle")
         if t and not t.startswith("REPLACE_"):
-            tt.append(f"  @{t:<32} {c['name']}  ->  handle \"{t}\"")
+            tt.append(f"  @{t:<32} {c['name']}  ->  handle \"{t}\"{tag}")
         if c.get("finsta"):
             u = c.get("finstaUsername")
             if not u:
                 gaps.append(f"  {c['name']}: finsta Instagram username not set in clients.json")
             rule = next(iter(c.get("batches") or []), {})
             fin.append(f"  @{u or '(unknown)':<32} {c['name']}  ->  handle \"{c['handle']}_finsta\""
-                       + (f"  (target {rule['target']} posts)" if rule.get("target") else ""))
-    print(f"PEAK PULSE CHECKLIST — {len(active)} active clients, {len(ig)+len(fb)+len(tt)} accounts + {len(fin)} finstas")
+                       + (f"  (target {rule['target']} posts)" if rule.get("target") else "") + tag)
+    print(f"PEAK PULSE CHECKLIST — {len(active)} active + {len(past)} past clients, {len(ig)+len(fb)+len(tt)} accounts + {len(fin)} finstas")
     print(f"\nInstagram ({len(ig)}):"); print("\n".join(ig) or "  none")
     print(f"\nFacebook ({len(fb)}):"); print("\n".join(fb) or "  none")
     print(f"\nTikTok ({len(tt)}):"); print("\n".join(tt) or "  none")
     print(f"\nFinstas, nightly ({len(fin)}):"); print("\n".join(fin) or "  none")
+    if dropped:
+        print("\nNo longer checked (over 12 months as past clients): " + ", ".join(dropped))
     if gaps:
         print("\nMISSING INFO (check these by name and tell Cameron):"); print("\n".join(gaps))
 

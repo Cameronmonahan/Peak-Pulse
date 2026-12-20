@@ -1425,7 +1425,7 @@ async function setClientArchived(handle, archived){
     const list = JSON.parse(decodeURIComponent(escape(atob(meta.content.replace(/\n/g, '')))));
     const c = list.find(x => x.handle === handle);
     if(!c) throw new Error('Client not found in clients.json');
-    if(archived) c.archived = true; else delete c.archived;
+    if(archived){ c.archived = true; c.archivedOn = localKey(new Date()); } else { delete c.archived; delete c.archivedOn; }
     const put = await fetch(url, { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, hdr),
       body: JSON.stringify({ message: `${c.name}: ${archived ? 'move to Past Clients' : 'move back to Active'} [dashboard]`,
         content: b64u(JSON.stringify(list, null, 2) + '\n'), sha: meta.sha, branch: 'main' }) });
