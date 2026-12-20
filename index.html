@@ -441,10 +441,16 @@
       <div><label>Facebook</label>
         <select id="ac-fb"><option value="">No Facebook</option><option value="yes">Track Facebook</option></select></div>
     </div>
+    <div id="ac-fb-box" style="display:none;">
+      <label>Facebook page link</label>
+      <input type="text" id="ac-fb-page" placeholder="https://facebook.com/...">
+    </div>
     <label>Industry (for the engagement benchmark)</label>
     <select id="ac-industry"></select>
     <label class="check"><input type="checkbox" id="ac-finsta"> Track a finsta batch for this client</label>
     <div class="batch-box" id="ac-batch-box">
+      <label>Finsta Instagram username *</label>
+      <input type="text" id="ac-finsta-user" placeholder="e.g. summitfinsta (the private approval account)">
       <div class="row">
         <div><label>Batch group</label>
           <select id="ac-batch-label"><option>Batch 1</option><option>Batch 2</option><option value="other">Other / own schedule</option></select></div>
@@ -1481,7 +1487,7 @@ async function addClientToJson(client){
   const $ = id => document.getElementById(id);
   const modal = $('add-client-modal'), msg = $('ac-msg');
   $('ac-industry').innerHTML = Object.keys(IG_BENCHMARKS).map(k => `<option${k === 'All Industries' ? ' selected' : ''}>${k}</option>`).join('');
-  const open = () => { $('add-client-form').reset(); $('ac-batch-box').style.display = 'none'; msg.textContent = ''; msg.className = 'msg'; modal.classList.add('open'); setTimeout(() => $('ac-name').focus(), 30); };
+  const open = () => { $('add-client-form').reset(); $('ac-batch-box').style.display = 'none'; $('ac-fb-box').style.display = 'none'; msg.textContent = ''; msg.className = 'msg'; modal.classList.add('open'); setTimeout(() => $('ac-name').focus(), 30); };
   const close = () => modal.classList.remove('open');
   $('add-client-btn').addEventListener('click', open);
   $('ac-cancel').addEventListener('click', close);
@@ -1492,6 +1498,7 @@ async function addClientToJson(client){
     if(e.target.checked && !$('ac-anchor').value) fillBatchFromGroup();
   });
   $('ac-batch-label').addEventListener('change', fillBatchFromGroup);
+  $('ac-fb').addEventListener('change', e => { $('ac-fb-box').style.display = e.target.value ? 'block' : 'none'; });
   const cleanHandle = v => v.trim().replace(/^@+/, '').replace(/^https?:\/\/(www\.)?(instagram|tiktok)\.com\/@?/i, '').replace(/[\/?#].*$/, '').toLowerCase();
   $('add-client-form').addEventListener('submit', async e => {
     e.preventDefault();
@@ -1500,14 +1507,21 @@ async function addClientToJson(client){
     const client = { name, handle };
     const tt = cleanHandle($('ac-tiktok').value);
     if(tt) client.tiktokHandle = tt;
-    if($('ac-fb').value) client.facebookHandle = handle + '_fb';
+    if($('ac-fb').value){
+      client.facebookHandle = handle + '_fb';
+      const page = $('ac-fb-page').value.trim();
+      if(page) client.facebookPage = /^https?:\/\//i.test(page) ? page : 'https://facebook.com/' + page.replace(/^@+/, '');
+    }
     client.industry = $('ac-industry').value;
     if($('ac-finsta').checked){
       const anchor = $('ac-anchor').value, target = parseInt($('ac-target').value, 10);
+      const fu = cleanHandle($('ac-finsta-user').value);
+      if(!fu){ msg.className = 'msg err'; msg.textContent = 'Add the finsta\'s Instagram username so the daily checks can find it.'; return; }
       if(!anchor || !(target > 0)){ msg.className = 'msg err'; msg.textContent = 'Give the batch a first due date and a post count.'; return; }
       const p = anchor.split('-').map(Number);
       const lbl = $('ac-batch-label').value;
       client.finsta = true;
+      client.finstaUsername = fu;
       client.batches = [{ label: lbl === 'other' ? name : lbl, weekday: new Date(p[0], p[1]-1, p[2]).getDay(),
         anchor, everyWeeks: parseInt($('ac-every').value, 10), target }];
     }

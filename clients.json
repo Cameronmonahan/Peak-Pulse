@@ -5,6 +5,7 @@
     "tiktokHandle": "paragon_custom_const",
     "industry": "Home Decor",
     "finsta": true,
+    "finstaUsername": "paragonfinsta",
     "batches": [
       {
         "label": "Batch 1",
@@ -21,6 +22,7 @@
     "facebookHandle": "legacyflooringsd_fb",
     "industry": "Home Decor",
     "finsta": true,
+    "finstaUsername": "legacyfloorfinsta",
     "batches": [
       {
         "label": "Batch 2",
@@ -36,6 +38,7 @@
     "handle": "marwooddesign",
     "industry": "Home Decor",
     "finsta": true,
+    "finstaUsername": "marwoodfinsta",
     "batches": [
       {
         "label": "Batch 1",
@@ -52,6 +55,7 @@
     "tiktokHandle": "REPLACE_venti_tiktok",
     "industry": "All Industries",
     "finsta": true,
+    "finstaUsername": "ventifinsta",
     "batches": [
       {
         "label": "Batch 1",
@@ -67,6 +71,7 @@
     "handle": "guide_n_gallop",
     "industry": "All Industries",
     "finsta": true,
+    "finstaUsername": "guidengallopfinsta",
     "batches": [
       {
         "label": "Batch 2",
@@ -83,6 +88,7 @@
     "tiktokHandle": "REPLACE_louie_tiktok",
     "industry": "Influencers",
     "finsta": true,
+    "finstaUsername": "louiehamnerfinsta",
     "batches": [
       {
         "label": "Batch 2",
@@ -112,6 +118,7 @@
     "facebookHandle": "diamondstrengthandwellness_fb",
     "industry": "Health & Beauty",
     "finsta": true,
+    "finstaUsername": "diamondgymfinsta",
     "batches": [
       {
         "label": "Batch 1",

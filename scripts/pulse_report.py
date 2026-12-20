@@ -13,6 +13,8 @@ Usage:
     cat report.json | GITHUB_TOKEN=... python3 scripts/pulse_report.py -
     python3 scripts/pulse_report.py report.json --local .      # no GitHub, edits local files (testing)
     python3 scripts/pulse_report.py report.json --local . --dry-run
+    python3 scripts/pulse_report.py --accounts          # the checklist: every active account to check, from clients.json
+    python3 scripts/pulse_report.py --accounts --local .   # same, from a local clients.json
 
 Env:
     GITHUB_TOKEN   token with Contents: write on the repo (never printed)
@@ -298,13 +300,53 @@ def rebuild_data_entry(data, daily, weekly, handle, meta, mon, sun):
     }
 
 
+# ---------------------------------------------------------------- checklist
+def print_checklist(clients):
+    """Every ACTIVE account to check, with the key to file it under. Clients added
+    from the dashboard's "+ Add client" button show up here automatically."""
+    active = [c for c in clients if not c.get("archived")]
+    ig, fb, tt, fin, gaps = [], [], [], [], []
+    for c in active:
+        ig.append(f"  @{c['handle']:<32} {c['name']}  ->  handle \"{c['handle']}\"")
+        if c.get("facebookHandle"):
+            where = c.get("facebookPage") or f"{c['name']} Facebook page"
+            fb.append(f"  {where}  ->  handle \"{c['facebookHandle']}\"")
+        t = c.get("tiktokHandle")
+        if t and not t.startswith("REPLACE_"):
+            tt.append(f"  @{t:<32} {c['name']}  ->  handle \"{t}\"")
+        if c.get("finsta"):
+            u = c.get("finstaUsername")
+            if not u:
+                gaps.append(f"  {c['name']}: finsta Instagram username not set in clients.json")
+            rule = next(iter(c.get("batches") or []), {})
+            fin.append(f"  @{u or '(unknown)':<32} {c['name']}  ->  handle \"{c['handle']}_finsta\""
+                       + (f"  (target {rule['target']} posts)" if rule.get("target") else ""))
+    print(f"PEAK PULSE CHECKLIST — {len(active)} active clients, {len(ig)+len(fb)+len(tt)} accounts + {len(fin)} finstas")
+    print(f"\nInstagram ({len(ig)}):"); print("\n".join(ig) or "  none")
+    print(f"\nFacebook ({len(fb)}):"); print("\n".join(fb) or "  none")
+    print(f"\nTikTok ({len(tt)}):"); print("\n".join(tt) or "  none")
+    print(f"\nFinstas, nightly ({len(fin)}):"); print("\n".join(fin) or "  none")
+    if gaps:
+        print("\nMISSING INFO (check these by name and tell Cameron):"); print("\n".join(gaps))
+
+
 # ---------------------------------------------------------------- main
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     flags = [a for a in sys.argv[1:] if a.startswith("--")]
-    if not args:
+    if not args and "--accounts" not in flags:
         raise SystemExit(__doc__)
     dry = "--dry-run" in flags
+    if "--accounts" in flags:
+        if "--local" in flags:
+            root = sys.argv[sys.argv.index("--local") + 1]
+            clients = json.load(open(os.path.join(root, "clients.json"), encoding="utf-8"))
+        else:
+            url = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/clients.json?t={int(time.time())}"
+            with urllib.request.urlopen(url, timeout=30) as r:
+                clients = json.loads(r.read().decode("utf-8"))
+        print_checklist(clients)
+        return
     src = sys.stdin.read() if args[0] == "-" else open(args[0], encoding="utf-8").read()
     report = json.loads(src)
 
