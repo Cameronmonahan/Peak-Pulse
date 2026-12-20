@@ -272,6 +272,8 @@
   .platform-badge svg{ width:12px; height:12px; display:block; }
 
   .view-btn.add-client{ margin-left:auto; color:var(--gold-bright); border-color:var(--gold); }
+  .finsta-btn{ margin:6px 0 0 6px; background:var(--surface-2); color:var(--gold-bright); border:1px solid var(--line); border-radius:8px; font:inherit; font-size:11px; padding:3px 8px; cursor:pointer; }
+  .finsta-btn:hover{ border-color:var(--gold); }
   .modal-bg{ position:fixed; inset:0; background:rgba(8,10,16,0.72); display:none; align-items:flex-start; justify-content:center; z-index:100; overflow-y:auto; padding:40px 16px; }
   .modal-bg.open{ display:flex; }
   .modal{ width:100%; max-width:520px; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; color:var(--text); }
@@ -471,6 +473,31 @@
   </form>
 </div>
 
+<div class="modal-bg" id="finsta-modal">
+  <form class="modal" id="finsta-form" autocomplete="off">
+    <h2 id="fm-title">Finsta</h2>
+    <div class="sub">The finsta is its own Instagram account, but its batch checks are reported under this client.</div>
+    <label>Finsta Instagram username *</label>
+    <input type="text" id="fm-user" placeholder="e.g. paragonfinsta">
+    <div class="row">
+      <div><label>Batch group</label>
+        <select id="fm-label"><option>Batch 1</option><option>Batch 2</option><option value="other">Other / own schedule</option></select></div>
+      <div><label>Posts per batch</label><input type="number" id="fm-target" min="1" value="7"></div>
+    </div>
+    <div class="row">
+      <div><label>Next due date</label><input type="date" id="fm-anchor"></div>
+      <div><label>Repeats every</label>
+        <select id="fm-every"><option value="1">Week</option><option value="2" selected>2 weeks</option><option value="4">4 weeks</option></select></div>
+    </div>
+    <div class="msg" id="fm-msg"></div>
+    <div class="actions">
+      <div class="view-btn" id="fm-remove" style="margin-right:auto;">Remove finsta</div>
+      <div class="view-btn" id="fm-cancel">Cancel</div>
+      <button type="submit" class="view-btn active" id="fm-save" style="font-family:inherit;">Save</button>
+    </div>
+  </form>
+</div>
+
 <main>
   <div class="grid" id="grid"></div>
 </main>
@@ -589,6 +616,8 @@ async function tryLoadClientsJson(){
           tiktokHandle: c.tiktokHandle || null,
           industry: c.industry || null,
           finsta: !!c.finsta,
+          finstaUsername: c.finstaUsername || null,
+          archivedOn: c.archivedOn || null,
           archived: !!c.archived,
           batches: c.batches || [],
           facebookHandle: c.facebookHandle || null,
@@ -1541,6 +1570,112 @@ async function addClientToJson(client){
   });
 })();
 
+/* ---- Attach / edit / remove a client's finsta ---- */
+async function updateClientInJson(handle, mutate, message){
+  if(!GH_TOKEN){
+    GH_TOKEN = (prompt('To save this, paste your GitHub token (the same one the entry form uses). It is not saved.') || '').trim();
+    if(!GH_TOKEN) return false;
+  }
+  const url = `https://api.github.com/repos/${CLIENTS_REPO}/contents/clients.json`;
+  const hdr = { 'Authorization': 'token ' + GH_TOKEN, 'Accept': 'application/vnd.github+json' };
+  for(let attempt = 0; attempt < 3; attempt++){
+    const r = await fetch(url + '?ref=main&t=' + Date.now(), { headers: hdr });
+    if(r.status === 401 || r.status === 403 || r.status === 404){ GH_TOKEN = ''; throw new Error('GitHub rejected that token (or it cannot write to this repo).'); }
+    if(!r.ok) throw new Error('Could not read clients.json (' + r.status + ')');
+    const meta = await r.json();
+    const list = JSON.parse(decodeURIComponent(escape(atob(meta.content.replace(/\n/g, '')))));
+    const c = list.find(x => x.handle === handle);
+    if(!c) throw new Error('Client not found in clients.json');
+    mutate(c);
+    const put = await fetch(url, { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, hdr),
+      body: JSON.stringify({ message: `${c.name}: ${message} [dashboard]`,
+        content: b64u(JSON.stringify(list, null, 2) + '\n'), sha: meta.sha, branch: 'main' }) });
+    if(put.ok) return c;
+    if(put.status !== 409 && put.status !== 422) throw new Error('Save failed (' + put.status + ')');
+  }
+  throw new Error('Save kept conflicting, try again in a moment.');
+}
+let FM_HANDLE = null;
+function openFinstaModal(client){
+  const $ = id => document.getElementById(id);
+  FM_HANDLE = client.handle;
+  const bt = (client.batches || [])[0] || {};
+  $('fm-title').textContent = (client.finsta ? 'Edit finsta: ' : 'Attach a finsta: ') + client.name;
+  $('fm-user').value = client.finstaUsername || '';
+  $('fm-label').value = (bt.label === 'Batch 1' || bt.label === 'Batch 2') ? bt.label : (bt.label ? 'other' : 'Batch 1');
+  $('fm-target').value = bt.target || 7;
+  $('fm-every').value = String(bt.everyWeeks || 2);
+  $('fm-anchor').value = '';
+  if(bt.anchor){ // roll the stored anchor forward to the next due date
+    let k = bt.anchor; const today = localKey(new Date()), step = 7 * (bt.everyWeeks || 1);
+    while(k < today) k = keyAddDays(k, step);
+    $('fm-anchor').value = k;
+  } else fmFillFromGroup();
+  $('fm-remove').style.display = client.finsta ? '' : 'none';
+  $('fm-msg').textContent = ''; $('fm-msg').className = 'msg';
+  document.getElementById('finsta-modal').classList.add('open');
+  setTimeout(() => $('fm-user').focus(), 30);
+}
+function fmFillFromGroup(){
+  const label = document.getElementById('fm-label').value;
+  const g = label === 'other' ? null : groupAnchor(label);
+  if(!g) return;
+  let k = g.anchor; const today = localKey(new Date()), step = 7 * (g.everyWeeks || 1);
+  while(k < today) k = keyAddDays(k, step);
+  document.getElementById('fm-anchor').value = k;
+  document.getElementById('fm-every').value = String(g.everyWeeks || 1);
+}
+(function setupFinstaModal(){
+  const $ = id => document.getElementById(id);
+  const modal = $('finsta-modal'), msg = $('fm-msg');
+  const close = () => modal.classList.remove('open');
+  $('fm-cancel').addEventListener('click', close);
+  modal.addEventListener('click', e => { if(e.target === modal) close(); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') close(); });
+  $('fm-label').addEventListener('change', fmFillFromGroup);
+  const apply = saved => {
+    const local = RAW_CLIENTS.find(c => c.handle === FM_HANDLE);
+    if(local){ local.finsta = !!saved.finsta; local.finstaUsername = saved.finstaUsername || null; local.batches = saved.batches || []; }
+    buildAccounts(); render();
+  };
+  $('fm-remove').addEventListener('click', async () => {
+    if(!confirm('Stop tracking this finsta? Its past batch history stays saved.')) return;
+    msg.className = 'msg'; msg.textContent = 'Saving to GitHub…';
+    try{
+      const saved = await updateClientInJson(FM_HANDLE, c => { delete c.finsta; delete c.finstaUsername; delete c.batches; }, 'remove finsta');
+      if(!saved){ msg.textContent = ''; return; }
+      apply(saved); msg.className = 'msg ok'; msg.textContent = '✓ Finsta removed.'; setTimeout(close, 1200);
+    }catch(err){ msg.className = 'msg err'; msg.textContent = err.message; }
+  });
+  $('finsta-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const user = $('fm-user').value.trim().replace(/^@+/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/[\/?#].*$/, '').toLowerCase();
+    const anchor = $('fm-anchor').value, target = parseInt($('fm-target').value, 10);
+    if(!user){ msg.className = 'msg err'; msg.textContent = 'Add the finsta\'s Instagram username.'; return; }
+    if(!anchor || !(target > 0)){ msg.className = 'msg err'; msg.textContent = 'Give the batch a due date and a post count.'; return; }
+    const p = anchor.split('-').map(Number), lbl = $('fm-label').value;
+    $('fm-save').disabled = true; msg.className = 'msg'; msg.textContent = 'Saving to GitHub…';
+    try{
+      const saved = await updateClientInJson(FM_HANDLE, c => {
+        const old = (c.batches || [])[0] || {};
+        c.finsta = true; c.finstaUsername = user;
+        // keep any extra fields (e.g. reels/photos split targets) on the existing batch
+        const every = parseInt($('fm-every').value, 10);
+        // Same schedule as before? Keep the original start date so past batches stay in the reports.
+        const sameCadence = old.anchor && old.everyWeeks === every &&
+          (((_dayNumOfKey(anchor) - _dayNumOfKey(old.anchor)) / 7) % every === 0);
+        const b = Object.assign({}, old, { label: lbl === 'other' ? (old.label && old.label !== 'Batch 1' && old.label !== 'Batch 2' ? old.label : c.name) : lbl,
+          weekday: new Date(p[0], p[1]-1, p[2]).getDay(), anchor: sameCadence ? old.anchor : anchor, everyWeeks: every, target });
+        if(old.reelsTarget != null && old.photosTarget != null && old.target !== target){ delete b.reelsTarget; delete b.photosTarget; }
+        c.batches = [b].concat((c.batches || []).slice(1));
+      }, 'finsta ' + user);
+      if(!saved){ msg.textContent = ''; return; }
+      apply(saved); msg.className = 'msg ok'; msg.textContent = '✓ Saved. The daily checks pick it up on their next run.'; setTimeout(close, 1400);
+    }catch(err){ msg.className = 'msg err'; msg.textContent = err.message; }
+    finally{ $('fm-save').disabled = false; }
+  });
+})();
+
 function addStatusSelects(){
   document.querySelectorAll('#grid .card[data-client-handle]').forEach(card => {
     const handle = card.dataset.clientHandle;
@@ -1564,6 +1699,12 @@ function addStatusSelects(){
       sel.disabled = false;
     });
     nameEl.insertAdjacentElement('afterend', sel);
+    const fb = document.createElement('button');
+    fb.type = 'button'; fb.className = 'finsta-btn';
+    fb.textContent = client.finsta ? 'Finsta ✎' : '+ Finsta';
+    fb.title = client.finsta ? `Edit finsta${client.finstaUsername ? ' @' + client.finstaUsername : ''}` : 'Attach a finsta to this client';
+    fb.addEventListener('click', e => { e.stopPropagation(); openFinstaModal(client); });
+    sel.insertAdjacentElement('afterend', fb);
   });
 }
 
