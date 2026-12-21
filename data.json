@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:15:28.000Z",
+  "generatedAt": "2026-12-21T21:15:35.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -64,7 +64,9 @@
       "followers": 1312,
       "deltaToday": 2,
       "engagementRate": 0.31,
-      "postDates": []
+      "postDates": [
+        "2026-12-21T12:00:00.000Z"
+      ]
     },
     "legacyflooringsd_fb": {
       "name": "Legacy Flooring",
@@ -82,7 +84,9 @@
       "followers": 10631,
       "deltaToday": -2,
       "engagementRate": 0.06,
-      "postDates": []
+      "postDates": [
+        "2026-12-21T12:00:00.000Z"
+      ]
     },
     "ventisalesgroup": {
       "name": "Venti Sales Group",
@@ -91,7 +95,9 @@
       "followers": 121,
       "deltaToday": 0,
       "engagementRate": 1.32,
-      "postDates": []
+      "postDates": [
+        "2026-12-21T12:00:00.000Z"
+      ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
@@ -127,7 +133,9 @@
       "followers": 11465,
       "deltaToday": 16,
       "engagementRate": 1.28,
-      "postDates": []
+      "postDates": [
+        "2026-12-21T12:00:00.000Z"
+      ]
     },
     "peakracefilms": {
       "name": "Peak Race Films",
