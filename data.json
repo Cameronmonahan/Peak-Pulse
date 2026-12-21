@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:06:08.000Z",
+  "generatedAt": "2026-12-21T04:06:56.000Z",
   "weekStart": "2026-12-14T07:00:00.000Z",
   "weekEnd": "2026-12-20T07:00:00.000Z",
   "accounts": {
@@ -9,7 +9,7 @@
       "platform": "instagram",
       "followers": 4502,
       "deltaToday": -4,
-      "engagementRate": 0.94,
+      "engagementRate": 0.48,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
         "2026-12-16T12:00:00.000Z",
@@ -34,7 +34,7 @@
       "platform": "instagram",
       "followers": 1962,
       "deltaToday": 0,
-      "engagementRate": 22.73,
+      "engagementRate": 22.82,
       "postDates": []
     },
     "diamondstrengthandwellness": {
@@ -43,7 +43,7 @@
       "platform": "instagram",
       "followers": 210,
       "deltaToday": 0,
-      "engagementRate": 9.42,
+      "engagementRate": 9.24,
       "postDates": []
     },
     "diamondstrengthandwellness_fb": {
@@ -61,7 +61,7 @@
       "platform": "instagram",
       "followers": 5084,
       "deltaToday": -1,
-      "engagementRate": 0.29,
+      "engagementRate": 0.31,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
         "2026-12-16T12:00:00.000Z",
@@ -103,9 +103,9 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10632,
-      "deltaToday": -1,
-      "engagementRate": 0.16,
+      "followers": 10633,
+      "deltaToday": 0,
+      "engagementRate": 0.06,
       "postDates": [
         "2026-12-15T12:00:00.000Z",
         "2026-12-16T12:00:00.000Z",
@@ -121,7 +121,7 @@
       "platform": "instagram",
       "followers": 121,
       "deltaToday": 0,
-      "engagementRate": 2.67,
+      "engagementRate": 1.32,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
         "2026-12-16T12:00:00.000Z",
@@ -135,7 +135,7 @@
       "platform": "instagram",
       "followers": 935,
       "deltaToday": 0,
-      "engagementRate": 1.27,
+      "engagementRate": 9.54,
       "postDates": [
         "2026-12-14T12:00:00.000Z",
         "2026-12-15T12:00:00.000Z",
@@ -159,16 +159,16 @@
       "platform": "tiktok",
       "followers": 798,
       "deltaToday": -1,
-      "engagementRate": 29.55,
+      "engagementRate": 29.65,
       "postDates": []
     },
     "built.bykate": {
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11444,
-      "deltaToday": 28,
-      "engagementRate": 3.2,
+      "followers": 11448,
+      "deltaToday": 32,
+      "engagementRate": 1.28,
       "postDates": [
         "2026-12-16T12:00:00.000Z",
         "2026-12-18T12:00:00.000Z",
