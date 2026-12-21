@@ -1,31 +1,30 @@
-Peak Pulse weekly report: Dec 7 – Dec 13
+Peak Pulse weekly report: Dec 14 – Dec 20
 
-Net followers +866 | Posted days 36 | Stories 46 | 5-5-5 days 0
+Net followers +211 | Posted days 38 | Stories 48 | 5-5-5 days 0
 
 FOR MONDAY'S MEETING
 - The Nano Nature had no Instagram posts logged this week.
-- Legacy Flooring Batch 2 (Dec 10): 5 of 14 posts delivered.
-- Venti Sales Group Batch 1 (Dec 8): 0 of 10 posts delivered.
+- Peak Race Films had no Instagram posts logged this week.
+- Paragon Custom Homes Batch 1 (Dec 17): 0 of 7 posts delivered.
 
 Client | Platform | Followers | Change | Posted | Stories | 5-5-5 | Engagement
-Paragon Custom Homes | Instagram | 5,086 | -7 | 3/7 | 0 | 0/7 | 0.29%
+Paragon Custom Homes | Instagram | 5,084 | -2 | 4/7 | 0 | 0/7 | 0.31%
 Paragon Custom Homes | TikTok | 48 | 0 | 0/7 | – | – | 42.08%
-Legacy Flooring | Instagram | 1,308 | 0 | 5/7 | 0 | 0/7 | 0.31%
-Legacy Flooring | Facebook | 483 | +1 | 5/7 | – | – | –
-Marwood Premium Cabinetry | Instagram | 10,632 | +2 | 7/7 | 2 | 0/7 | 0.16%
-Venti Sales Group | Instagram | 120 | +3 | 5/7 | 0 | 0/7 | 2.67%
-Guide N Gallop | Instagram | 931 | +5 | 3/7 | 3 | 0/7 | 1.27%
-Louie Hamner | Instagram | 4,511 | -2 | 3/7 | 5 | 0/7 | 0.94%
-Peak Exposure Media | Instagram | 17,918 | -4 | 1/7 | 2 | 0/7 | –
-The Nano Nature | Instagram | 1,972 | -5 | 0/7 | 0 | 0/7 | 22.73%
-The Nano Nature | TikTok | 800 | -2 | 0/7 | – | – | 29.55%
-Built by Kate | Instagram | 11,210 | +875 | 4/7 | 34 | 0/7 | 3.20%
+Legacy Flooring | Instagram | 1,310 | +2 | 5/7 | 0 | 0/7 | 0.31%
+Legacy Flooring | Facebook | 483 | 0 | 5/7 | – | – | –
+Marwood Premium Cabinetry | Instagram | 10,633 | +1 | 6/7 | 5 | 0/7 | 0.06%
+Venti Sales Group | Instagram | 121 | +1 | 4/7 | 0 | 0/7 | 1.32%
+Guide N Gallop | Instagram | 936 | +5 | 5/7 | 4 | 0/7 | 9.54%
+Louie Hamner | Instagram | 4,502 | -9 | 4/7 | 14 | 0/7 | 0.48%
+Peak Exposure Media | Instagram | 17,904 | -14 | 1/7 | 0 | 0/7 | –
+The Nano Nature | Instagram | 1,962 | -10 | 0/7 | 0 | 0/7 | 22.82%
+The Nano Nature | TikTok | 798 | -2 | 0/7 | – | – | 29.65%
+Built by Kate | Instagram | 11,449 | +239 | 4/7 | 25 | 0/7 | 1.28%
+Peak Race Films | Instagram | 1 | – | 0/7 | 0 | 0/7 | –
 
 CONTENT BATCHES DUE
-Legacy Flooring Batch 2 (Dec 10): 5/14 posts [not completed yet]
-Venti Sales Group Batch 1 (Dec 8): 0/10 posts [not completed yet]
-Guide N Gallop Batch 2 (Dec 10): 11/7 posts [completed Dec 10]
-Louie Hamner Batch 2 (Dec 10): 7/7 posts [completed Dec 10]
+Paragon Custom Homes Batch 1 (Dec 17): 0/7 posts [not completed yet]
+Marwood Premium Cabinetry Batch 1 (Dec 17): 14/14 posts [completed Dec 17]
 
-PDF report: https://cameronmonahan.github.io/Peak-Pulse/reports/peak-pulse-2026-12-07.pdf
+PDF report: https://cameronmonahan.github.io/Peak-Pulse/reports/peak-pulse-2026-12-14.pdf
 Live dashboard: https://cameronmonahan.github.io/Peak-Pulse/
