@@ -608,8 +608,8 @@
     },
     {
       "date": "2026-12-22",
-      "posted": false,
-      "followers": 5083,
+      "posted": true,
+      "followers": 5081,
       "stories": 0
     }
   ],
@@ -3113,7 +3113,7 @@
       "date": "2026-12-21",
       "posted": true,
       "followers": 935,
-      "stories": 1
+      "stories": 2
     },
     {
       "date": "2026-12-22",
@@ -4280,7 +4280,7 @@
       "date": "2026-12-22",
       "posted": false,
       "followers": 17902,
-      "stories": 0
+      "stories": 1
     }
   ],
   "thenanonature": [
@@ -7619,7 +7619,7 @@
     {
       "date": "2026-12-22",
       "posted": false,
-      "followers": 11485,
+      "followers": 11486,
       "stories": 0
     }
   ],
@@ -9785,7 +9785,7 @@
     {
       "date": "2026-12-22",
       "posted": true,
-      "followers": 1,
+      "followers": 3,
       "stories": 0
     }
   ]
