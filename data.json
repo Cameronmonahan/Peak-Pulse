@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:15:44.000Z",
+  "generatedAt": "2026-12-22T00:13:45.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -121,8 +121,8 @@
       "name": "The Nano Nature",
       "handle": "the.nano.nature",
       "platform": "tiktok",
-      "followers": 798,
-      "deltaToday": 0,
+      "followers": 799,
+      "deltaToday": 1,
       "engagementRate": 29.65,
       "postDates": []
     },
@@ -130,8 +130,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11465,
-      "deltaToday": 16,
+      "followers": 11468,
+      "deltaToday": 19,
       "engagementRate": 1.28,
       "postDates": [
         "2026-12-21T12:00:00.000Z"
