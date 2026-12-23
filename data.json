@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:37:03.000Z",
+  "generatedAt": "2026-12-23T17:09:35.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4496,
-      "deltaToday": -2,
+      "followers": 4495,
+      "deltaToday": -3,
       "engagementRate": 0.48,
       "postDates": [
         "2026-12-22T12:00:00.000Z"
@@ -18,8 +18,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17899,
-      "deltaToday": -2,
+      "followers": 17897,
+      "deltaToday": -4,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -65,8 +65,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1311,
-      "deltaToday": 1,
+      "followers": 1312,
+      "deltaToday": 2,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -88,8 +88,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10627,
-      "deltaToday": -1,
+      "followers": 10626,
+      "deltaToday": -2,
       "engagementRate": 0.06,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -140,8 +140,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11524,
-      "deltaToday": 21,
+      "followers": 11541,
+      "deltaToday": 38,
       "engagementRate": 1.28,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
