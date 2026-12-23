@@ -4280,7 +4280,7 @@
       "date": "2026-12-22",
       "posted": false,
       "followers": 17901,
-      "stories": 1
+      "stories": 3
     }
   ],
   "thenanonature": [
@@ -7619,7 +7619,7 @@
     {
       "date": "2026-12-22",
       "posted": true,
-      "followers": 11494,
+      "followers": 11503,
       "stories": 3
     }
   ],
@@ -7930,6 +7930,13 @@
       "date": "2026-12-21",
       "reels": 1,
       "photos": 0
+    },
+    {
+      "date": "2026-12-22",
+      "reels": 1,
+      "photos": 2,
+      "closeReels": 1,
+      "closePhotos": 2
     }
   ],
   "legacyflooringsd_finsta": [
@@ -8235,6 +8242,11 @@
     },
     {
       "date": "2026-12-21",
+      "reels": 5,
+      "photos": 5
+    },
+    {
+      "date": "2026-12-22",
       "reels": 5,
       "photos": 5
     }
@@ -8547,6 +8559,11 @@
       "date": "2026-12-21",
       "reels": 6,
       "photos": 5
+    },
+    {
+      "date": "2026-12-22",
+      "reels": 3,
+      "photos": 4
     }
   ],
   "louiehamner_finsta": [
@@ -8857,6 +8874,11 @@
       "date": "2026-12-21",
       "reels": 0,
       "photos": 5
+    },
+    {
+      "date": "2026-12-22",
+      "reels": 4,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -9157,6 +9179,11 @@
     },
     {
       "date": "2026-12-21",
+      "reels": 2,
+      "photos": 2
+    },
+    {
+      "date": "2026-12-22",
       "reels": 2,
       "photos": 2
     }
@@ -9463,6 +9490,11 @@
       "date": "2026-12-21",
       "reels": 7,
       "photos": 7
+    },
+    {
+      "date": "2026-12-22",
+      "reels": 7,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -9767,6 +9799,11 @@
       "date": "2026-12-21",
       "reels": 0,
       "photos": 0
+    },
+    {
+      "date": "2026-12-22",
+      "reels": 0,
+      "photos": 0
     }
   ],
   "peakracefilms": [
@@ -9785,8 +9822,8 @@
     {
       "date": "2026-12-22",
       "posted": true,
-      "followers": 4,
-      "stories": 2
+      "followers": 7,
+      "stories": 3
     }
   ]
 }
