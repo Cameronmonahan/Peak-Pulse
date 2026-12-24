@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:05:31.000Z",
+  "generatedAt": "2026-12-24T14:42:00.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -7,8 +7,8 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4494,
-      "deltaToday": -4,
+      "followers": 4497,
+      "deltaToday": 3,
       "engagementRate": 0.48,
       "postDates": [
         "2026-12-22T12:00:00.000Z"
@@ -19,7 +19,7 @@
       "handle": "peakexposuremedia",
       "platform": "instagram",
       "followers": 17897,
-      "deltaToday": -4,
+      "deltaToday": 0,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -55,7 +55,7 @@
       "handle": "paragon_custom_construction",
       "platform": "instagram",
       "followers": 5087,
-      "deltaToday": 6,
+      "deltaToday": 0,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-22T12:00:00.000Z"
@@ -66,7 +66,7 @@
       "handle": "legacyflooringsd",
       "platform": "instagram",
       "followers": 1312,
-      "deltaToday": 2,
+      "deltaToday": 0,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -90,8 +90,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10626,
-      "deltaToday": -2,
+      "followers": 10625,
+      "deltaToday": -1,
       "engagementRate": 0.06,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -145,8 +145,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11569,
-      "deltaToday": 66,
+      "followers": 11583,
+      "deltaToday": 14,
       "engagementRate": 1.28,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -158,11 +158,12 @@
       "handle": "peakracefilms",
       "platform": "instagram",
       "followers": 9,
-      "deltaToday": 2,
+      "deltaToday": 0,
       "engagementRate": 0,
       "postDates": [
         "2026-12-22T12:00:00.000Z",
-        "2026-12-23T12:00:00.000Z"
+        "2026-12-23T12:00:00.000Z",
+        "2026-12-24T12:00:00.000Z"
       ]
     }
   }
