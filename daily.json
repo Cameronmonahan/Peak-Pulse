@@ -3765,7 +3765,7 @@
     {
       "date": "2026-12-23",
       "posted": false,
-      "followers": 4495,
+      "followers": 4494,
       "stories": 0
     }
   ],
@@ -7699,8 +7699,8 @@
     {
       "date": "2026-12-23",
       "posted": false,
-      "followers": 11559,
-      "stories": 2
+      "followers": 11569,
+      "stories": 4
     }
   ],
   "ventisalesgroup_finsta": [
@@ -8017,6 +8017,11 @@
       "photos": 2,
       "closeReels": 1,
       "closePhotos": 2
+    },
+    {
+      "date": "2026-12-23",
+      "reels": 1,
+      "photos": 2
     }
   ],
   "legacyflooringsd_finsta": [
@@ -8327,6 +8332,11 @@
     },
     {
       "date": "2026-12-22",
+      "reels": 5,
+      "photos": 5
+    },
+    {
+      "date": "2026-12-23",
       "reels": 5,
       "photos": 5
     }
@@ -8644,6 +8654,11 @@
       "date": "2026-12-22",
       "reels": 3,
       "photos": 4
+    },
+    {
+      "date": "2026-12-23",
+      "reels": 3,
+      "photos": 4
     }
   ],
   "louiehamner_finsta": [
@@ -8959,6 +8974,11 @@
       "date": "2026-12-22",
       "reels": 4,
       "photos": 5
+    },
+    {
+      "date": "2026-12-23",
+      "reels": 4,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -9264,6 +9284,11 @@
     },
     {
       "date": "2026-12-22",
+      "reels": 2,
+      "photos": 2
+    },
+    {
+      "date": "2026-12-23",
       "reels": 2,
       "photos": 2
     }
@@ -9575,6 +9600,11 @@
       "date": "2026-12-22",
       "reels": 7,
       "photos": 7
+    },
+    {
+      "date": "2026-12-23",
+      "reels": 7,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -9882,6 +9912,11 @@
     },
     {
       "date": "2026-12-22",
+      "reels": 0,
+      "photos": 0
+    },
+    {
+      "date": "2026-12-23",
       "reels": 0,
       "photos": 0
     }
