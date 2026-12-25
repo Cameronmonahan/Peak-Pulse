@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:05:09.000Z",
+  "generatedAt": "2026-12-25T04:09:02.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -94,8 +94,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10625,
-      "deltaToday": -1,
+      "followers": 10624,
+      "deltaToday": -2,
       "engagementRate": 0.06,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -120,8 +120,8 @@
       "name": "Guide N Gallop",
       "handle": "guide_n_gallop",
       "platform": "instagram",
-      "followers": 935,
-      "deltaToday": 0,
+      "followers": 934,
+      "deltaToday": -1,
       "engagementRate": 9.54,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -150,8 +150,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11586,
-      "deltaToday": 17,
+      "followers": 11590,
+      "deltaToday": 21,
       "engagementRate": 1.28,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
