@@ -1903,7 +1903,7 @@
     {
       "date": "2026-12-24",
       "posted": true,
-      "followers": 10625,
+      "followers": 10624,
       "stories": 0
     }
   ],
@@ -3178,7 +3178,7 @@
     {
       "date": "2026-12-24",
       "posted": false,
-      "followers": 935,
+      "followers": 934,
       "stories": 0
     }
   ],
@@ -7779,8 +7779,8 @@
     {
       "date": "2026-12-24",
       "posted": false,
-      "followers": 11586,
-      "stories": 4
+      "followers": 11590,
+      "stories": 6
     }
   ],
   "ventisalesgroup_finsta": [
@@ -8102,6 +8102,11 @@
       "date": "2026-12-23",
       "reels": 1,
       "photos": 2
+    },
+    {
+      "date": "2026-12-24",
+      "reels": 1,
+      "photos": 2
     }
   ],
   "legacyflooringsd_finsta": [
@@ -8419,6 +8424,13 @@
       "date": "2026-12-23",
       "reels": 5,
       "photos": 5
+    },
+    {
+      "date": "2026-12-24",
+      "reels": 5,
+      "photos": 5,
+      "closeReels": 5,
+      "closePhotos": 5
     }
   ],
   "guide_n_gallop_finsta": [
@@ -8739,6 +8751,14 @@
       "date": "2026-12-23",
       "reels": 3,
       "photos": 4
+    },
+    {
+      "date": "2026-12-24",
+      "reels": 3,
+      "photos": 4,
+      "closeReels": 3,
+      "closePhotos": 4,
+      "completedOn": "2026-12-24"
     }
   ],
   "louiehamner_finsta": [
@@ -9059,6 +9079,14 @@
       "date": "2026-12-23",
       "reels": 4,
       "photos": 5
+    },
+    {
+      "date": "2026-12-24",
+      "reels": 4,
+      "photos": 5,
+      "closeReels": 4,
+      "closePhotos": 5,
+      "completedOn": "2026-12-24"
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -9369,6 +9397,11 @@
     },
     {
       "date": "2026-12-23",
+      "reels": 2,
+      "photos": 2
+    },
+    {
+      "date": "2026-12-24",
       "reels": 2,
       "photos": 2
     }
@@ -9685,6 +9718,11 @@
       "date": "2026-12-23",
       "reels": 7,
       "photos": 7
+    },
+    {
+      "date": "2026-12-24",
+      "reels": 7,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -9997,6 +10035,11 @@
     },
     {
       "date": "2026-12-23",
+      "reels": 0,
+      "photos": 0
+    },
+    {
+      "date": "2026-12-24",
       "reels": 0,
       "photos": 0
     }
