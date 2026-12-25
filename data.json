@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:38:23.000Z",
+  "generatedAt": "2026-12-25T17:01:53.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -67,8 +67,8 @@
       "name": "Legacy Flooring",
       "handle": "legacyflooringsd",
       "platform": "instagram",
-      "followers": 1312,
-      "deltaToday": 0,
+      "followers": 1311,
+      "deltaToday": -1,
       "engagementRate": 0.31,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -94,8 +94,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10649,
-      "deltaToday": 25,
+      "followers": 10659,
+      "deltaToday": 35,
       "engagementRate": 0.06,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
