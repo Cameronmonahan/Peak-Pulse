@@ -632,7 +632,7 @@
     },
     {
       "date": "2026-12-26",
-      "posted": false,
+      "posted": true,
       "followers": 5085,
       "stories": 0
     }
@@ -1279,7 +1279,7 @@
     {
       "date": "2026-12-26",
       "posted": false,
-      "followers": 1312,
+      "followers": 1310,
       "stories": 0
     }
   ],
@@ -1939,7 +1939,7 @@
     {
       "date": "2026-12-26",
       "posted": false,
-      "followers": 10689,
+      "followers": 10702,
       "stories": 0
     }
   ],
@@ -7475,6 +7475,11 @@
       "date": "2026-12-24",
       "posted": false,
       "followers": 24
+    },
+    {
+      "date": "2026-12-26",
+      "posted": false,
+      "followers": 24
     }
   ],
   "built.bykate": [
@@ -7928,8 +7933,8 @@
     },
     {
       "date": "2026-12-26",
-      "posted": false,
-      "followers": 11622,
+      "posted": true,
+      "followers": 11625,
       "stories": 0
     }
   ],
