@@ -1921,7 +1921,7 @@
     {
       "date": "2026-12-25",
       "posted": true,
-      "followers": 10675,
+      "followers": 10683,
       "stories": 0
     }
   ],
@@ -3837,7 +3837,7 @@
     {
       "date": "2026-12-25",
       "posted": false,
-      "followers": 4497,
+      "followers": 4496,
       "stories": 0
     }
   ],
@@ -7854,8 +7854,8 @@
     {
       "date": "2026-12-25",
       "posted": false,
-      "followers": 11612,
-      "stories": 1
+      "followers": 11613,
+      "stories": 5
     }
   ],
   "ventisalesgroup_finsta": [
@@ -8182,6 +8182,11 @@
       "date": "2026-12-24",
       "reels": 1,
       "photos": 2
+    },
+    {
+      "date": "2026-12-25",
+      "reels": 1,
+      "photos": 2
     }
   ],
   "legacyflooringsd_finsta": [
@@ -8506,6 +8511,11 @@
       "photos": 5,
       "closeReels": 5,
       "closePhotos": 5
+    },
+    {
+      "date": "2026-12-25",
+      "reels": 5,
+      "photos": 5
     }
   ],
   "guide_n_gallop_finsta": [
@@ -8834,6 +8844,11 @@
       "closeReels": 3,
       "closePhotos": 4,
       "completedOn": "2026-12-24"
+    },
+    {
+      "date": "2026-12-25",
+      "reels": 3,
+      "photos": 4
     }
   ],
   "louiehamner_finsta": [
@@ -9162,6 +9177,11 @@
       "closeReels": 4,
       "closePhotos": 5,
       "completedOn": "2026-12-24"
+    },
+    {
+      "date": "2026-12-25",
+      "reels": 4,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -9477,6 +9497,11 @@
     },
     {
       "date": "2026-12-24",
+      "reels": 2,
+      "photos": 2
+    },
+    {
+      "date": "2026-12-25",
       "reels": 2,
       "photos": 2
     }
@@ -9798,6 +9823,11 @@
       "date": "2026-12-24",
       "reels": 7,
       "photos": 7
+    },
+    {
+      "date": "2026-12-25",
+      "reels": 7,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -10115,6 +10145,11 @@
     },
     {
       "date": "2026-12-24",
+      "reels": 0,
+      "photos": 0
+    },
+    {
+      "date": "2026-12-25",
       "reels": 0,
       "photos": 0
     }
