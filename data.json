@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:40:00.000Z",
+  "generatedAt": "2026-12-27T21:11:55.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -99,8 +99,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10745,
-      "deltaToday": 16,
+      "followers": 10748,
+      "deltaToday": 19,
       "engagementRate": 0.06,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
@@ -121,7 +121,8 @@
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-23T12:00:00.000Z",
-        "2026-12-25T12:00:00.000Z"
+        "2026-12-25T12:00:00.000Z",
+        "2026-12-27T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
@@ -160,13 +161,14 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11657,
-      "deltaToday": 18,
+      "followers": 11659,
+      "deltaToday": 20,
       "engagementRate": 1.28,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-22T12:00:00.000Z",
-        "2026-12-26T12:00:00.000Z"
+        "2026-12-26T12:00:00.000Z",
+        "2026-12-27T12:00:00.000Z"
       ]
     },
     "peakracefilms": {
