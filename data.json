@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:15:19.000Z",
+  "generatedAt": "2026-12-28T19:36:44.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -10,14 +10,16 @@
       "followers": 4495,
       "deltaToday": 1,
       "engagementRate": 0.53,
-      "postDates": []
+      "postDates": [
+        "2026-12-28T12:00:00.000Z"
+      ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17893,
-      "deltaToday": -3,
+      "followers": 17894,
+      "deltaToday": -2,
       "engagementRate": 0.43,
       "postDates": []
     },
@@ -79,10 +81,12 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10779,
-      "deltaToday": 12,
+      "followers": 10785,
+      "deltaToday": 18,
       "engagementRate": 0.11,
-      "postDates": []
+      "postDates": [
+        "2026-12-28T12:00:00.000Z"
+      ]
     },
     "ventisalesgroup": {
       "name": "Venti Sales Group",
@@ -91,7 +95,9 @@
       "followers": 120,
       "deltaToday": 0,
       "engagementRate": 3.17,
-      "postDates": []
+      "postDates": [
+        "2026-12-28T12:00:00.000Z"
+      ]
     },
     "guide_n_gallop": {
       "name": "Guide N Gallop",
@@ -124,10 +130,12 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11684,
-      "deltaToday": 13,
+      "followers": 11688,
+      "deltaToday": 17,
       "engagementRate": 1.32,
-      "postDates": []
+      "postDates": [
+        "2026-12-28T12:00:00.000Z"
+      ]
     },
     "peakracefilms": {
       "name": "Peak Race Films",
