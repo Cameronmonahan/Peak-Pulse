@@ -59,6 +59,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 0.31
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 0.36
     }
   ],
   "legacyflooringsd": [
@@ -117,6 +121,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 0.31
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 0.21
     }
   ],
   "marwooddesign": [
@@ -175,6 +183,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 0.06
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 0.11
     }
   ],
   "ventisalesgroup": [
@@ -237,6 +249,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 1.32
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 3.17
     }
   ],
   "guide_n_gallop": [
@@ -299,6 +315,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 9.54
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 6.14
     }
   ],
   "louiehamner": [
@@ -361,6 +381,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 0.48
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 0.53
     }
   ],
   "built.bykate": [
@@ -399,6 +423,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 1.28
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 1.32
     }
   ],
   "peakexposuremedia": [
@@ -451,6 +479,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 22.82
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 22.85
     }
   ],
   "diamondstrengthandwellness": [
@@ -493,6 +525,10 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 9.24
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 9.19
     }
   ],
   "paragon_custom_const": [
@@ -534,6 +570,10 @@
     },
     {
       "weekStart": "2026-12-14",
+      "engagementRate": 42.08
+    },
+    {
+      "weekStart": "2026-12-21",
       "engagementRate": 42.08
     }
   ],
@@ -577,12 +617,22 @@
     {
       "weekStart": "2026-12-14",
       "engagementRate": 29.65
+    },
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 29.66
     }
   ],
   "legacyflooringsd_fb": [
     {
       "weekStart": "2026-10-19",
       "engagementRate": 0.37
+    }
+  ],
+  "peakracefilms": [
+    {
+      "weekStart": "2026-12-21",
+      "engagementRate": 12.0
     }
   ]
 }
