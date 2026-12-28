@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:08:09.000Z",
+  "generatedAt": "2026-12-28T03:21:41.000Z",
   "weekStart": "2026-12-21T07:00:00.000Z",
   "weekEnd": "2026-12-27T07:00:00.000Z",
   "accounts": {
@@ -7,9 +7,9 @@
       "name": "Louie Hamner",
       "handle": "louiehamner",
       "platform": "instagram",
-      "followers": 4495,
-      "deltaToday": 3,
-      "engagementRate": 0.48,
+      "followers": 4494,
+      "deltaToday": 2,
+      "engagementRate": 0.53,
       "postDates": [
         "2026-12-22T12:00:00.000Z",
         "2026-12-24T12:00:00.000Z",
@@ -31,7 +31,7 @@
       "platform": "instagram",
       "followers": 1959,
       "deltaToday": -1,
-      "engagementRate": 22.82,
+      "engagementRate": 22.85,
       "postDates": []
     },
     "diamondstrengthandwellness": {
@@ -40,7 +40,7 @@
       "platform": "instagram",
       "followers": 211,
       "deltaToday": -1,
-      "engagementRate": 9.24,
+      "engagementRate": 9.19,
       "postDates": []
     },
     "diamondstrengthandwellness_fb": {
@@ -56,9 +56,9 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5085,
-      "deltaToday": 0,
-      "engagementRate": 0.31,
+      "followers": 5084,
+      "deltaToday": -1,
+      "engagementRate": 0.36,
       "postDates": [
         "2026-12-22T12:00:00.000Z",
         "2026-12-24T12:00:00.000Z",
@@ -72,7 +72,7 @@
       "platform": "instagram",
       "followers": 1310,
       "deltaToday": 0,
-      "engagementRate": 0.31,
+      "engagementRate": 0.21,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-22T12:00:00.000Z",
@@ -99,9 +99,9 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10754,
-      "deltaToday": 25,
-      "engagementRate": 0.06,
+      "followers": 10762,
+      "deltaToday": 33,
+      "engagementRate": 0.11,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-22T12:00:00.000Z",
@@ -118,7 +118,7 @@
       "platform": "instagram",
       "followers": 120,
       "deltaToday": -1,
-      "engagementRate": 1.32,
+      "engagementRate": 3.17,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-23T12:00:00.000Z",
@@ -132,7 +132,7 @@
       "platform": "instagram",
       "followers": 935,
       "deltaToday": 0,
-      "engagementRate": 9.54,
+      "engagementRate": 6.14,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-23T12:00:00.000Z",
@@ -155,16 +155,16 @@
       "platform": "tiktok",
       "followers": 797,
       "deltaToday": 0,
-      "engagementRate": 29.65,
+      "engagementRate": 29.66,
       "postDates": []
     },
     "built.bykate": {
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11666,
-      "deltaToday": 27,
-      "engagementRate": 1.28,
+      "followers": 11671,
+      "deltaToday": 32,
+      "engagementRate": 1.32,
       "postDates": [
         "2026-12-21T12:00:00.000Z",
         "2026-12-22T12:00:00.000Z",
@@ -178,7 +178,7 @@
       "platform": "instagram",
       "followers": 10,
       "deltaToday": 0,
-      "engagementRate": 0,
+      "engagementRate": 12.0,
       "postDates": [
         "2026-12-22T12:00:00.000Z",
         "2026-12-23T12:00:00.000Z",
