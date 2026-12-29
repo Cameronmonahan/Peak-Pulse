@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:32:00.000Z",
+  "generatedAt": "2026-12-29T21:05:02.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -89,8 +89,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10828,
-      "deltaToday": 19,
+      "followers": 10831,
+      "deltaToday": 22,
       "engagementRate": 0.11,
       "postDates": [
         "2026-12-28T12:00:00.000Z"
@@ -138,8 +138,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11710,
-      "deltaToday": 14,
+      "followers": 11719,
+      "deltaToday": 23,
       "engagementRate": 1.32,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
