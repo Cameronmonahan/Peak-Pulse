@@ -1302,7 +1302,7 @@
     },
     {
       "date": "2026-12-28",
-      "posted": false,
+      "posted": true,
       "followers": 1312,
       "stories": 0
     }
@@ -1975,7 +1975,7 @@
     {
       "date": "2026-12-28",
       "posted": true,
-      "followers": 10791,
+      "followers": 10799,
       "stories": 1
     }
   ],
@@ -4531,7 +4531,7 @@
     {
       "date": "2026-12-28",
       "posted": true,
-      "followers": 17894,
+      "followers": 17897,
       "stories": 0
     }
   ],
@@ -6745,8 +6745,8 @@
     },
     {
       "date": "2026-12-28",
-      "posted": false,
-      "followers": 483
+      "posted": true,
+      "followers": 484
     }
   ],
   "diamondstrengthandwellness": [
@@ -8094,8 +8094,8 @@
     {
       "date": "2026-12-28",
       "posted": true,
-      "followers": 11690,
-      "stories": 1
+      "followers": 11694,
+      "stories": 2
     }
   ],
   "ventisalesgroup_finsta": [
