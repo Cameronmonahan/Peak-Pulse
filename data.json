@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:14:03.000Z",
+  "generatedAt": "2026-12-30T19:38:10.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -11,15 +11,16 @@
       "deltaToday": 1,
       "engagementRate": 0.53,
       "postDates": [
-        "2026-12-28T12:00:00.000Z"
+        "2026-12-28T12:00:00.000Z",
+        "2026-12-30T12:00:00.000Z"
       ]
     },
     "peakexposuremedia": {
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17901,
-      "deltaToday": 3,
+      "followers": 17902,
+      "deltaToday": 4,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-28T12:00:00.000Z"
@@ -56,11 +57,12 @@
       "name": "Paragon Custom Homes",
       "handle": "paragon_custom_construction",
       "platform": "instagram",
-      "followers": 5080,
-      "deltaToday": -1,
+      "followers": 5081,
+      "deltaToday": 0,
       "engagementRate": 0.36,
       "postDates": [
-        "2026-12-28T12:00:00.000Z"
+        "2026-12-28T12:00:00.000Z",
+        "2026-12-30T12:00:00.000Z"
       ]
     },
     "legacyflooringsd": {
@@ -95,7 +97,8 @@
       "engagementRate": 0.11,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
-        "2026-12-29T12:00:00.000Z"
+        "2026-12-29T12:00:00.000Z",
+        "2026-12-30T12:00:00.000Z"
       ]
     },
     "ventisalesgroup": {
@@ -142,12 +145,13 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11777,
-      "deltaToday": 23,
+      "followers": 11782,
+      "deltaToday": 28,
       "engagementRate": 1.32,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
-        "2026-12-29T12:00:00.000Z"
+        "2026-12-29T12:00:00.000Z",
+        "2026-12-30T12:00:00.000Z"
       ]
     },
     "peakracefilms": {
