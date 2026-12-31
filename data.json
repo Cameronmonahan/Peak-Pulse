@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:07:50.000Z",
+  "generatedAt": "2026-12-31T00:09:52.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -19,8 +19,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17902,
-      "deltaToday": 4,
+      "followers": 17904,
+      "deltaToday": 6,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-28T12:00:00.000Z"
@@ -110,7 +110,8 @@
       "deltaToday": 0,
       "engagementRate": 3.17,
       "postDates": [
-        "2026-12-28T12:00:00.000Z"
+        "2026-12-28T12:00:00.000Z",
+        "2026-12-30T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
@@ -146,8 +147,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11783,
-      "deltaToday": 29,
+      "followers": 11784,
+      "deltaToday": 30,
       "engagementRate": 1.32,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
