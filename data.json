@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:12:25.000Z",
+  "generatedAt": "2026-12-31T19:38:26.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -19,8 +19,8 @@
       "name": "Peak Exposure Media",
       "handle": "peakexposuremedia",
       "platform": "instagram",
-      "followers": 17907,
-      "deltaToday": -2,
+      "followers": 17908,
+      "deltaToday": -1,
       "engagementRate": 0.43,
       "postDates": [
         "2026-12-28T12:00:00.000Z"
@@ -75,7 +75,8 @@
       "postDates": [
         "2026-12-28T12:00:00.000Z",
         "2026-12-29T12:00:00.000Z",
-        "2026-12-30T12:00:00.000Z"
+        "2026-12-30T12:00:00.000Z",
+        "2026-12-31T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -149,21 +150,22 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11802,
-      "deltaToday": 12,
+      "followers": 11803,
+      "deltaToday": 13,
       "engagementRate": 1.32,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
         "2026-12-29T12:00:00.000Z",
-        "2026-12-30T12:00:00.000Z"
+        "2026-12-30T12:00:00.000Z",
+        "2026-12-31T12:00:00.000Z"
       ]
     },
     "peakracefilms": {
       "name": "Peak Race Films",
       "handle": "peakracefilms",
       "platform": "instagram",
-      "followers": 11,
-      "deltaToday": 0,
+      "followers": 12,
+      "deltaToday": 1,
       "engagementRate": 12.0,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
