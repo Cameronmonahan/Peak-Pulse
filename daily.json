@@ -659,6 +659,12 @@
       "posted": true,
       "followers": 5081,
       "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 5080,
+      "stories": 0
     }
   ],
   "legacyflooringsd": [
@@ -1328,6 +1334,12 @@
       "date": "2026-12-30",
       "posted": true,
       "followers": 1312,
+      "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 1313,
       "stories": 0
     }
   ],
@@ -2011,6 +2023,12 @@
     {
       "date": "2026-12-30",
       "posted": true,
+      "followers": 10843,
+      "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
       "followers": 10843,
       "stories": 0
     }
@@ -2698,6 +2716,12 @@
       "posted": true,
       "followers": 120,
       "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 121,
+      "stories": 0
     }
   ],
   "guide_n_gallop": [
@@ -3360,6 +3384,12 @@
       "posted": false,
       "followers": 937,
       "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 935,
+      "stories": 0
     }
   ],
   "louiehamner": [
@@ -4019,6 +4049,12 @@
       "posted": true,
       "followers": 4494,
       "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 4492,
+      "stories": 0
     }
   ],
   "peakexposuremedia": [
@@ -4616,6 +4652,12 @@
       "date": "2026-12-30",
       "posted": false,
       "followers": 17909,
+      "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 17906,
       "stories": 0
     }
   ],
@@ -5264,6 +5306,12 @@
       "posted": false,
       "followers": 1956,
       "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 1954,
+      "stories": 0
     }
   ],
   "paragon_custom_const": [
@@ -5876,6 +5924,11 @@
       "date": "2026-12-30",
       "posted": false,
       "followers": 49
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 49
     }
   ],
   "the.nano.nature": [
@@ -6471,6 +6524,11 @@
       "date": "2026-12-30",
       "posted": false,
       "followers": 797
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 797
     }
   ],
   "legacyflooringsd_fb": [
@@ -6872,6 +6930,11 @@
     {
       "date": "2026-12-30",
       "posted": true,
+      "followers": 484
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
       "followers": 484
     }
   ],
@@ -7379,6 +7442,12 @@
       "posted": false,
       "followers": 211,
       "stories": 0
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 211,
+      "stories": 0
     }
   ],
   "diamondstrengthandwellness_fb": [
@@ -7774,6 +7843,11 @@
     },
     {
       "date": "2026-12-30",
+      "posted": false,
+      "followers": 24
+    },
+    {
+      "date": "2026-12-31",
       "posted": false,
       "followers": 24
     }
@@ -8256,6 +8330,12 @@
       "posted": true,
       "followers": 11790,
       "stories": 2
+    },
+    {
+      "date": "2026-12-31",
+      "posted": false,
+      "followers": 11797,
+      "stories": 0
     }
   ],
   "ventisalesgroup_finsta": [
@@ -10792,6 +10872,12 @@
     },
     {
       "date": "2026-12-30",
+      "posted": true,
+      "followers": 11,
+      "stories": 0
+    },
+    {
+      "date": "2026-12-31",
       "posted": true,
       "followers": 11,
       "stories": 0
