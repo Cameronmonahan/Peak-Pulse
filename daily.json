@@ -6528,7 +6528,7 @@
     {
       "date": "2026-12-31",
       "posted": false,
-      "followers": 797
+      "followers": 795
     }
   ],
   "legacyflooringsd_fb": [
@@ -7446,7 +7446,7 @@
     {
       "date": "2026-12-31",
       "posted": false,
-      "followers": 211,
+      "followers": 210,
       "stories": 0
     }
   ],
@@ -8334,7 +8334,7 @@
     {
       "date": "2026-12-31",
       "posted": true,
-      "followers": 11811,
+      "followers": 11813,
       "stories": 1
     }
   ],
@@ -8692,6 +8692,11 @@
       "date": "2026-12-30",
       "reels": 6,
       "photos": 2
+    },
+    {
+      "date": "2026-12-31",
+      "reels": 6,
+      "photos": 2
     }
   ],
   "legacyflooringsd_finsta": [
@@ -9044,6 +9049,11 @@
     },
     {
       "date": "2026-12-30",
+      "reels": 0,
+      "photos": 5
+    },
+    {
+      "date": "2026-12-31",
       "reels": 0,
       "photos": 5
     }
@@ -9404,6 +9414,11 @@
       "date": "2026-12-30",
       "reels": 6,
       "photos": 1
+    },
+    {
+      "date": "2026-12-31",
+      "reels": 6,
+      "photos": 6
     }
   ],
   "louiehamner_finsta": [
@@ -9762,6 +9777,11 @@
       "date": "2026-12-30",
       "reels": 4,
       "photos": 5
+    },
+    {
+      "date": "2026-12-31",
+      "reels": 4,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -10109,6 +10129,13 @@
       "date": "2026-12-30",
       "reels": 2,
       "photos": 2
+    },
+    {
+      "date": "2026-12-31",
+      "reels": 2,
+      "photos": 2,
+      "closeReels": 2,
+      "closePhotos": 2
     }
   ],
   "marwooddesign_finsta": [
@@ -10458,6 +10485,14 @@
       "date": "2026-12-30",
       "reels": 7,
       "photos": 7
+    },
+    {
+      "date": "2026-12-31",
+      "reels": 7,
+      "photos": 7,
+      "closeReels": 7,
+      "closePhotos": 7,
+      "completedOn": "2026-12-31"
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -10807,6 +10842,13 @@
       "date": "2026-12-30",
       "reels": 2,
       "photos": 3
+    },
+    {
+      "date": "2026-12-31",
+      "reels": 2,
+      "photos": 3,
+      "closeReels": 2,
+      "closePhotos": 3
     }
   ],
   "peakracefilms": [
@@ -10879,7 +10921,7 @@
     {
       "date": "2026-12-31",
       "posted": true,
-      "followers": 12,
+      "followers": 13,
       "stories": 0
     }
   ]
