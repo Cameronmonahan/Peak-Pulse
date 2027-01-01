@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:14:06.000Z",
+  "generatedAt": "2027-01-01T04:20:25.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -39,8 +39,8 @@
       "name": "Diamond Strength & Wellness",
       "handle": "diamondstrengthandwellness",
       "platform": "instagram",
-      "followers": 211,
-      "deltaToday": 0,
+      "followers": 210,
+      "deltaToday": -1,
       "engagementRate": 9.19,
       "postDates": []
     },
@@ -143,8 +143,8 @@
       "name": "The Nano Nature",
       "handle": "the.nano.nature",
       "platform": "tiktok",
-      "followers": 797,
-      "deltaToday": 0,
+      "followers": 795,
+      "deltaToday": -2,
       "engagementRate": 29.66,
       "postDates": []
     },
@@ -152,8 +152,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11811,
-      "deltaToday": 21,
+      "followers": 11813,
+      "deltaToday": 23,
       "engagementRate": 1.32,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
@@ -166,8 +166,8 @@
       "name": "Peak Race Films",
       "handle": "peakracefilms",
       "platform": "instagram",
-      "followers": 12,
-      "deltaToday": 1,
+      "followers": 13,
+      "deltaToday": 2,
       "engagementRate": 12.0,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
