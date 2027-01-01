@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:36:56.000Z",
+  "generatedAt": "2027-01-01T21:15:08.000Z",
   "weekStart": "2026-12-28T07:00:00.000Z",
   "weekEnd": "2027-01-03T07:00:00.000Z",
   "accounts": {
@@ -78,7 +78,8 @@
         "2026-12-28T12:00:00.000Z",
         "2026-12-29T12:00:00.000Z",
         "2026-12-30T12:00:00.000Z",
-        "2026-12-31T12:00:00.000Z"
+        "2026-12-31T12:00:00.000Z",
+        "2027-01-01T12:00:00.000Z"
       ]
     },
     "legacyflooringsd_fb": {
@@ -99,8 +100,8 @@
       "name": "Marwood Premium Cabinetry",
       "handle": "marwooddesign",
       "platform": "instagram",
-      "followers": 10843,
-      "deltaToday": 1,
+      "followers": 10844,
+      "deltaToday": 2,
       "engagementRate": 0.11,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
@@ -119,7 +120,8 @@
       "engagementRate": 3.17,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
-        "2026-12-30T12:00:00.000Z"
+        "2026-12-30T12:00:00.000Z",
+        "2027-01-01T12:00:00.000Z"
       ]
     },
     "guide_n_gallop": {
@@ -156,8 +158,8 @@
       "name": "Built by Kate",
       "handle": "built.bykate",
       "platform": "instagram",
-      "followers": 11812,
-      "deltaToday": -1,
+      "followers": 11811,
+      "deltaToday": -2,
       "engagementRate": 1.32,
       "postDates": [
         "2026-12-28T12:00:00.000Z",
