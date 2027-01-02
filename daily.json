@@ -2047,7 +2047,7 @@
     {
       "date": "2027-01-01",
       "posted": true,
-      "followers": 10844,
+      "followers": 10843,
       "stories": 0
     }
   ],
@@ -4699,7 +4699,7 @@
     {
       "date": "2027-01-01",
       "posted": false,
-      "followers": 17905,
+      "followers": 17904,
       "stories": 0
     }
   ],
@@ -8414,7 +8414,7 @@
     {
       "date": "2027-01-01",
       "posted": true,
-      "followers": 11808,
+      "followers": 11813,
       "stories": 2
     }
   ],
@@ -8777,6 +8777,11 @@
       "date": "2026-12-31",
       "reels": 6,
       "photos": 2
+    },
+    {
+      "date": "2027-01-01",
+      "reels": 6,
+      "photos": 2
     }
   ],
   "legacyflooringsd_finsta": [
@@ -9134,6 +9139,11 @@
     },
     {
       "date": "2026-12-31",
+      "reels": 0,
+      "photos": 5
+    },
+    {
+      "date": "2027-01-01",
       "reels": 0,
       "photos": 5
     }
@@ -9499,6 +9509,11 @@
       "date": "2026-12-31",
       "reels": 6,
       "photos": 6
+    },
+    {
+      "date": "2027-01-01",
+      "reels": 6,
+      "photos": 6
     }
   ],
   "louiehamner_finsta": [
@@ -9862,6 +9877,11 @@
       "date": "2026-12-31",
       "reels": 4,
       "photos": 5
+    },
+    {
+      "date": "2027-01-01",
+      "reels": 4,
+      "photos": 5
     }
   ],
   "diamondstrengthandwellness_finsta": [
@@ -10216,6 +10236,11 @@
       "photos": 2,
       "closeReels": 2,
       "closePhotos": 2
+    },
+    {
+      "date": "2027-01-01",
+      "reels": 2,
+      "photos": 2
     }
   ],
   "marwooddesign_finsta": [
@@ -10573,6 +10598,11 @@
       "closeReels": 7,
       "closePhotos": 7,
       "completedOn": "2026-12-31"
+    },
+    {
+      "date": "2027-01-01",
+      "reels": 7,
+      "photos": 7
     }
   ],
   "paragon_custom_construction_finsta": [
@@ -10929,6 +10959,11 @@
       "photos": 3,
       "closeReels": 2,
       "closePhotos": 3
+    },
+    {
+      "date": "2027-01-01",
+      "reels": 2,
+      "photos": 3
     }
   ],
   "peakracefilms": [
@@ -11007,7 +11042,7 @@
     {
       "date": "2027-01-01",
       "posted": true,
-      "followers": 13,
+      "followers": 14,
       "stories": 0
     }
   ]
